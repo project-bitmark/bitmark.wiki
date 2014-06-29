@@ -11,3 +11,12 @@ Currency Codes:
 * MARK: 1 Mark, 0.001 Bitmark
 * mb: 1 Markbit, 0.001 Mark, 0.000001 Bitmark
 
+Address Prefixes:
+* 85 (b) Bitmark pubkey hash
+* 5 Bitmark script hash
+* 73 (B) Bitmark Private key (for uncompressed pubkey)
+* 73 Bitmark Private key (for compressed pubkey)
+* 130 (u) Bitmark testnet pubkey hash
+* 196 Bitmark Testnet script hash
+* 185 (U) Bitmark Testnet Private key (for uncompressed pubkey)
+* 185 Bitmark Testnet Private key (for compressed pubkey)
