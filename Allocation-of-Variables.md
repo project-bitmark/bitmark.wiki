@@ -11,6 +11,9 @@ Currency Codes:
 * MARK: 1 Mark, 0.001 Bitmark
 * mb: 1 Markbit, 0.001 Mark, 0.000001 Bitmark
 
+Client Name:
+* Pfennig
+
 Address Prefixes:
 * 85 (b) Bitmark pubkey hash
 * 5 Bitmark script hash
