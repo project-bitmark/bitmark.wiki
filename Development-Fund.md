@@ -1,3 +1,12 @@
+Bitmark has [swapped to a Foundation](https://bitcointalk.org/index.php?topic=660544.msg7759377#msg7759377), where donations will be taken for long term development.
+
+Taxation seemed reasonable, however it [breaks compatibility with existing cryptographic currency software](https://bitcointalk.org/index.php?topic=660544.msg7757958#msg7757958).
+
+We have also suggested an [alternative to IPO for PoW coins](https://bitcointalk.org/index.php?topic=684526.0), which Bitmark may use if approved by the community.
+
+### Everything below this line is archived for posterity
+***
+
 To incentivize long term active development on the Bitmark Project, a small 0.250% tax (to be confirmed, may decrease, will not increase) on each block generated will be used to fund development and pay for resources.
 
 In addition a 50% transaction fee tax which halves every time the block reward changes is added to encourage development which focuses on getting more people using Bitmark.
