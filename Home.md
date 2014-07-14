@@ -65,7 +65,7 @@ Halving every 3 years, with intermediary decreases every 18 months.
 * 1.25 after 12 years
 * ...
 
-Total Supply: ~ 27.58 million coins.
+Total Supply: ~27.58 million coins (27,579,894.73108000 to be exact).
 
 **Halving Rationale**: Rapid block halving creates early bird incentives, the quicker the reward halves the more unstable the coin and unfair the distribution, and the more likely it will be considered and act like a project/currency with no longevity.
 
