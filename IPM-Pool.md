@@ -6,7 +6,7 @@ It is reasonable to think of the IPM Pool as the opposite of most traditional mi
 
 Users have the knowledge that investors believe in the currency they are using which helps maintain the value of the currency.
 
-Users know that a fair percentage of the new Bitmarks generated daily are bought at near production cost which gives them faith that the exchange rate of the currency is reasonable and not manipulated by miner coercion.
+Users know that a fair percentage of the new Bitmarks generated daily are bought at near production cost which gives them faith that the exchange rate of the currency is reasonable and not manipulated.
 
 The hashrate contributed by the IPM pool keeps the network relatively fast and relatively stable, even when multipools hop on and off the bitmark network, since 35% of the target network hashrate is provided by the IPM pool.
 
