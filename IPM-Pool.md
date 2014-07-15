@@ -93,6 +93,8 @@ As difficulty rises we should see more distributed investments, with larger inve
 ### Does the Bitmark Foundation have a target donation amount?
 The Bitmark Foundation aims to acquire 0.250% of the total currency supply in order to support long term development on the project, 70,000 BTM in total.
 
+Operating at full capacity it would take 280 days of IPM mining to reach this target.
+
 Once this target is reached the 5% fee will be reduced to that required to run the IPM Pool, which we expect to be under 0.1%. Voluntary donations will still be accepted.
 
 Any excess funds will be used distributed between charitable causes.
