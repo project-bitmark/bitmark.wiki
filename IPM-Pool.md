@@ -128,9 +128,13 @@ The IPM pool has a varied hashing power, whereas the hashrate of honest miners i
 This has not been decided yet, some ideas include: Put aside for charity, Distributed to investors as a bonus,  or used to reward third party open source projects which build on Bitmark. We will seek community guidance on this matter.
 
 ### Additional Details
-We look to mitigate the risk of holding a large number of investments, and the risk of a single investor dominating the IPO pool by creating a maximum estimated queue length of 5 days, and a maximum active or queued investment of 2 days. These figures may be adapted once the pool is running, we can only estimate proposed figures as this has not been done before.
+We look to mitigate the risk of holding a large number of investments by creating a maximum estimated queue length of 5 days. This figure may be adjusted once the pool is running, we can only estimate at this time as this has not been done before.
 
 The IPM Pool is entirely voluntary, there is no expectation or requirement for anybody to use it.
+
+The IPM system will run anonymously, users will enter a bitmark address, the IPM pool system will then associate and return a unique bitcoin address for the investment. All payouts and reports will be based on these paired addresses.
+
+Investors can further automate their investments by setting the output address of traditional multipools or systems with automated withdraws to be their IPM Pool BTC address.
 
 There is no limited time frame as to when the IPM pool is open, some days it may run at full capacity and others at zero. We hope that the percentage of network hashing power provided by the IPM pool reasonably increases to the maximum of 35% as the value proposition of Project Bitmark increases.
 
