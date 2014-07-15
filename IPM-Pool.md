@@ -87,3 +87,33 @@ HR = hashrate in MH/s.
 RS = [Block Reward Schedule](https://github.com/project-bitmark/bitmark/wiki#block-reward--currency-supply-20-bitmarks) 1,2,3 correlating to 20, 20 and 5 BTM respectively.
 
 The current Litecoin network difficulty at the time of writing is around 20,000.
+
+As difficulty rises we should see more distributed investments, with larger investors migrating towards mining themselves which further distributes network hashing power and aids to phase out the IPM Pool Naturally.
+
+### Does the Bitmark Foundation have a target donation amount?
+The Bitmark Foundation aims to acquire 0.250% of the total currency supply in order to support long term development on the project, 70,000 BTM in total.
+
+Once this target is reached the 5% fee will be reduced to that required to run the IPM Pool, which we expect to be under 0.1%. Voluntary donations will still be accepted.
+
+Any excess funds will be used distributed between charitable causes.
+
+No funds from the Bitmark Foundation will be used until after 2015-07-13.
+
+As the purpose of Bitmark is to create a daily use currency, we expect that BTM will be used to pay for any costs incurred by the foundation.
+
+We plan to create a bounty system for all Bitmark tasks, where BTM bounties are attached to units of works, and then released to whoever completes the work after it is approved. Turning the Bitmark Foundation in to autonomous non profit corporation.
+
+If another currency is needed then BTM will either be offered to the community at the base production cost, or sold on open markets so long as no undue downward pressure would be created by doing so. We propose to cap the amount of BTM which can at one time to a to be determined percentage of the total holdings.
+
+### What happens to transaction fees?
+This has not been decided yet, some ideas include: Put aside for charity, Distributed to investors as a bonus,  or used to reward third party open source projects which build on Bitmark. We will seek the communities guidance on this matter.
+
+### Additional Details
+We look to mitigate the risk of holding a large number of investments, and the risk of a single investor dominating the IPO pool by create a maximum estimated queue length of 5 days, and a maximum active or queued investment of 2 days. These figures may be adapted once the pool is running, we can only estimate proposed figures as this has not been done before.
+
+The IPM Pool is entirely voluntary, there is no expectation or requirement for anybody to use it.
+
+There is no limited time frame as to when the IPM pool is open, some days it may run at full capacity and others at zero. We hope that the percentage of network hashing power provided by the IPM pool reasonably increases to the maximum of 35% as the value proposition of Project Bitmark increases.
+
+### Where can I find the Bitmark IPM Pool?
+This document is currently a proposal, once approved by the community a transparent and automated IPM Pool (the first) will be created. Fully automated hiring of mining rig may not be possible, so some manual process may be involved at first.
