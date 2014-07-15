@@ -60,7 +60,7 @@ At the time of writing the average cost per megahash per day is $0.62 or 0.001 B
 
 Production costs will vary over time, for the purpose of this question we will suppose they are fixed at the current price of $0.62 per MH/day.
 
-The following chart projects an estimated production cost of the IPM Pool:
+The following chart projects an estimated production cost of the IPM Pool, and the estimated production cost of 1 BTM at each difficulty:
 ```
 Network		Required	Maximum IPM	IPM Pool	Production Cost
 Difficulty	Network HR	Pool HR	 	Day Cost	of 1 BTM at RS1,2,3	
