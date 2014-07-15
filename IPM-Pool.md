@@ -125,7 +125,7 @@ An additional benefit of this cushioning is that it disincentives the actions of
 The IPM pool has a varied hashing power, whereas the hashrate of honest miners is a fixed resource.
 
 ### What happens to transaction fees?
-This has not been decided yet, some ideas include: Put aside for charity, Distributed to investors as a bonus,  or used to reward third party open source projects which build on Bitmark. We will seek the communities guidance on this matter.
+This has not been decided yet, some ideas include: Put aside for charity, Distributed to investors as a bonus,  or used to reward third party open source projects which build on Bitmark. We will seek community guidance on this matter.
 
 ### Additional Details
 We look to mitigate the risk of holding a large number of investments, and the risk of a single investor dominating the IPO pool by creating a maximum estimated queue length of 5 days, and a maximum active or queued investment of 2 days. These figures may be adapted once the pool is running, we can only estimate proposed figures as this has not been done before.
