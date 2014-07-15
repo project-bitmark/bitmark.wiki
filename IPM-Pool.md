@@ -2,23 +2,16 @@
 
 IPM defines a fair way of balancing the interests of miners, investors, developers, and users.
 
-It is reasonable to think of the IPM Pool as the opposite of most traditional mining pools. Rather than miners minting currency to exchange for BTC, the IPM pool consists of investors turning BTC in to BTM by cooperatively hiring mining rigs to support the network. This has multiple benefits for all Bitmark parties, and allows Investors to acquire Bitmarks fairly at a price close to that of production.
+It is reasonable to think of the IPM Pool as the opposite of most mining pools. Rather than miners minting currency to exchange for BTC, the IPM pool consists of investors turning BTC in to BTM by cooperatively hiring mining rigs to support the network. This has multiple benefits for all Bitmark parties, and allows Investors to acquire Bitmarks fairly at a price close to that of production.
 
-Users have the knowledge that investors believe in the currency they are using which helps maintain the value of the currency.
-
-Users know that a fair percentage of the new Bitmarks generated daily are bought at near production cost which gives them faith that the exchange rate of the currency is reasonable and not manipulated.
-
-The hashrate contributed by the IPM pool keeps the network relatively fast and relatively stable, even when multipools hop on and off the bitmark network, since 35% of the target network hashrate is provided by the IPM pool.
-
-The IPM pools presence ensures a portion of the hashing power is distributed which helps mitigate against 51% attacks.
-
-Honest miners who wish to support the network have the knowledge that the investors see value in the coin. If any unfair miner with a lot of hashing power joins the network to drive up the difficulty and then leaves,  the honest miners know that the IPM pool will contribute 35% of the required hashing power to keep the network moving reasonably quickly, as the IPM pool has a variable hashrate compared to the honest miners hashrate which is a fixed resource.
-
-5% of the bitmarks minted by the mining pool go to the Bitmark Foundation to support long term development of Bitmark. This increases the stability of Bitmark as a project, encourages the earned value of Bitmark, and secures the investment made by all parties.
-
-Investors can acquire a fair percentage of BTM at a cost near that of production, alleviate downward pressure on the markets since less of the rewards go to miners, encourage honest miners via the support they offer, which further alleviates downward pressure as miners will be encouraged to hold rather than dump.
-
-Natural growth in all areas of Bitmark is encouraged by the presence of the IPM Pool, as it unifies the efforts of miners, investors, and developers so that all support each other fairly, with no single section able to acquire an unfair advantage.
+## Benefits
+* **Relatively fast and relative stable network**: The hashrate contributed by the IPM pool keeps the network relatively fast and relatively stable, even when multipools hop on and off the bitmark network, since 35% of the target network hashrate is provided by the IPM pool.
+* **Decreased effects from unfair actors**: If any unfair miner with a lot of hashing power joins the network to drive up the difficulty and then leaves,  the honest miners know that the IPM pool will contribute 35% of the required hashing power to keep the network moving reasonably quickly, as the IPM pool has a variable hashrate compared to the honest miners hashrate which is a fixed resource.
+* **Increased Network Security**: The presence of the IPM pools ensures a portion of the network hashing power is always with an honest node, additionally honest miners are encouraged and rewarded fairly by being part of a network with an IPM pool. This helps mitigate against 51% attacks and creates a more secure network for all parties.
+* **Decreased Price Volatility**: Investors can acquire a fair percentage of the available daily BTM at a cost near that of production, their actions encourage honest miners who believe in Bitmark and see some value in holding it. These two factors work together to reduce downward pressure on the markets, and keep the price from drifting too far for the production cost.
+* **Stable Development**: 5% of the bitmarks minted by the mining pool go to the Bitmark Foundation to support long term development of Bitmark. This increases the stability of Bitmark as a project, encourages the earned value of Bitmark, and secures the investment made by all parties.
+* **Natural Growth**: Natural growth in all areas of Bitmark is encouraged by the presence of the IPM Pool, as it unifies the efforts of miners, investors, and developers so that they all support each other fairly, with no single party able to acquire an unfair advantage.
+* **Encouraged Adoption**: The combined benefits of the IPM Pool encourages adoption, users have the knowledge that investors believe in the currency they are using, that a fair percentage of the new Bitmarks generated daily are bought at near production cost which gives them faith that the exchange rate of the currency is reasonable and not manipulated, the network is kept relatively fast secure and stable making it particularly suited to a daily transaction network, user focussed development is always active and fairly funded.
 
 ### How many Bitmarks can the IPM pool mine per day?
 The target block time for the Bitmark network is 120 seconds, this equates to 720 Blocks per day.
