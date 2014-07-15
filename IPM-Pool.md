@@ -105,17 +105,34 @@ As the purpose of Bitmark is to create a daily use currency, we expect that BTM 
 
 We plan to create a bounty system for all Bitmark tasks, where BTM bounties are attached to units of works, and then released to whoever completes the work after it is approved. Turning the Bitmark Foundation in to autonomous non profit corporation.
 
-If another currency is needed then BTM will either be offered to the community at the base production cost, or sold on open markets so long as no undue downward pressure would be created by doing so. We propose to cap the amount of BTM which can at one time to a to be determined percentage of the total holdings.
+If another currency is needed then BTM will either be offered to the community at the base production cost, or sold on open markets so long as no undue downward pressure would be created by doing so. We propose to cap the amount of BTM which can be sold at one time to a percentage of the total foundation holdings.
+
+### How does this benefit me as a miner?
+We will answer this with a real world example.
+
+Upon release Bitmark's network difficulty increased to 4, then 16, then 52.09. Once the difficulty had reached 52.9028 some mining power dissipated from the network, meaning it ran slower for all concerned. This is a well documented problem for PoW currencies, often caused by multi pools.
+
+On this occasion the [required network hashrate to achieve 2 minute blocks was 1.893GH/s](#how-is-the-ipm-pool-maximum-hashrate-calculated), whilst the network of honest miners was running at around 1GH/s.
+
+There was a shortfall of roughly 0.9GH/s.
+
+If the IPM pool had been active at this stage it would have supplied 35% of the target hashrate, 662MH/s. The total network hashrate would then have been 1.66GH/s.
+
+The presence of an IPM pool on the Bitmark network will cushion the effects of large difficulty changes, ensure the block time doesn't drift too far from the target, and still allow the difficulty to naturally change over time. In this example it would fall, but more gently.
+
+An additional benefit of this cushioning is that it disincentives the actions of multipools and short term miners, as the difficulty does not drop to an amount that makes there hashing power as effective.
+
+The IPM pool has a varied hashing power, whereas the hashrate of honest miners is a fixed resource.
 
 ### What happens to transaction fees?
 This has not been decided yet, some ideas include: Put aside for charity, Distributed to investors as a bonus,  or used to reward third party open source projects which build on Bitmark. We will seek the communities guidance on this matter.
 
 ### Additional Details
-We look to mitigate the risk of holding a large number of investments, and the risk of a single investor dominating the IPO pool by create a maximum estimated queue length of 5 days, and a maximum active or queued investment of 2 days. These figures may be adapted once the pool is running, we can only estimate proposed figures as this has not been done before.
+We look to mitigate the risk of holding a large number of investments, and the risk of a single investor dominating the IPO pool by creating a maximum estimated queue length of 5 days, and a maximum active or queued investment of 2 days. These figures may be adapted once the pool is running, we can only estimate proposed figures as this has not been done before.
 
 The IPM Pool is entirely voluntary, there is no expectation or requirement for anybody to use it.
 
 There is no limited time frame as to when the IPM pool is open, some days it may run at full capacity and others at zero. We hope that the percentage of network hashing power provided by the IPM pool reasonably increases to the maximum of 35% as the value proposition of Project Bitmark increases.
 
 ### Where can I find the Bitmark IPM Pool?
-This document is currently a proposal, once approved by the community a transparent and automated IPM Pool (the first) will be created. Fully automated hiring of mining rig may not be possible, so some manual process may be involved at first.
+This document is currently a proposal, once approved by the community a transparent and automated IPM Pool (the first) will be created. Fully automated hiring of mining rigs may not be possible, so some manual process may be involved at first.
