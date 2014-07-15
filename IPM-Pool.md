@@ -17,9 +17,9 @@ It is reasonable to think of the IPM Pool as the opposite of most mining pools. 
 The target block time for the Bitmark network is 120 seconds, this equates to 720 Blocks per day.
 During the first [block reward period](https://github.com/project-bitmark/bitmark/wiki#block-reward--currency-supply-20-bitmarks) 20 new coins are minted with each block. This totals 14,400 BTM per day.
 
-The maximum IPM Pool hashrate is currently set at 35% of the required network hashrate.
+The maximum IPM Pool hashrate is currently set at **35%** of the required network hashrate.
 
-The IPM Pool therefore can mint a maximum of roughly 5040 BTM per day, some variance is to be expected as total network hashrate may rise or fall during the day.
+The IPM Pool therefore can mint a maximum of roughly **5040 BTM per day**, some variance is to be expected as total network hashrate may rise or fall during the day.
 
 ### How does the investment system work?
 Investments are defined as BTC transactions, each individual investor may have multiple active investments.
