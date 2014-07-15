@@ -120,7 +120,7 @@ If the IPM pool had been active at this stage it would have supplied 35% of the 
 
 The presence of an IPM pool on the Bitmark network will cushion the effects of large difficulty changes, ensure the block time doesn't drift too far from the target, and still allow the difficulty to naturally change over time. In this example it would fall, but more gently.
 
-An additional benefit of this cushioning is that it disincentives the actions of multipools and short term miners, as the difficulty does not drop to an amount that makes there hashing power as effective.
+An additional benefit of this cushioning is that it disincentives the actions of multipools and short term miners, as the difficulty does not drop to an amount that makes their hashing power as effective.
 
 The IPM pool has a varied hashing power, whereas the hashrate of honest miners is a fixed resource.
 
