@@ -55,4 +55,33 @@ For a difficulty of 52.9028 we can calculate that the required hashrate as follo
 
 The maximum IPM Pool hashrate is currently set at 35% of the required network hashrate. In this example it would be 662MH/s (662,712,737.945).
 
-### Q
+### How much does 35% of the network hashrate cost the IPM Pool to produce?
+At the time of writing the average cost per megahash per day is $0.62 or 0.001 BTC. The maximum IPM Pool hashrate is 35% of the required network hashrate.
+
+Production costs will vary over time, for the purpose of this question we will suppose they are fixed at the current price of $0.62 per MH/day.
+
+The following chart projects an estimated production cost of the IPM Pool:
+```
+Network		Required	Maximum IPM	IPM Pool	Production Cost
+Difficulty	Network HR	Pool HR	 	Day Cost	of 1 BTM at RS1,2,3	
+16			572.66		200.43		$124		$0.0247
+32			1145.32		400.86		$249		$0.0493
+64			2290.65		801.73		$497		$0.0986
+128			4581.3		1603.45		$994		$0.1973
+256			9162.6		3206.91		$1,988		$0.3945
+512			18325.19	6413.82		$3,977		$0.789, $1.57
+1024		36650.39	12827.64	$7,953		$1.578, $3.15
+2048		73300.78	25655.27	$15,906		$3.156, $6.31
+4096		146601.55	51310.54	$31,813		$6.312, $12.62
+8192		293203.1	102621.09	$63,625		$12.62,	$25.24, $50.49
+10000		357913.94	125269.88	$77,667		$15.41,	$30.82, $61.64
+15000		536870.91	187904.82	$116,501	$23.11,	$46.23, $92.46
+20000		715827.88	250539.76	$155,335	$30.82,	$61.64, $123.28
+25000		894784.85	313174.7	$194,168	$38.52,	$77.05, $154.10
+30000		1073741.82	375809.64	$233,002	$46.23, $92.46, $184.92
+40000		1431655.77	501079.52	$310,669	$61.64,	$123.28, $246.56
+50000		1789569.71	626349.4	$388,337	$77.05,	$154.10, $308.20
+```
+HR = hashrate.
+RS = [Block Reward Schedule](https://github.com/project-bitmark/bitmark/wiki#block-reward--currency-supply-20-bitmarks) 1,2,3 correlating to 20, 20 and 5 BTM respectively.
+The current Litecoin network difficulty at the time of writing is around 20,000.
