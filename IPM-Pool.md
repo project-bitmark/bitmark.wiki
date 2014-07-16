@@ -104,7 +104,7 @@ As difficulty rises we should see more distributed investments, with larger inve
 ### Information for Investors
 The IPM Pool gives you a way to acquire an amount of BTM at a price close to the production cost.
 
-You are investing in all aspects of Bitmark, there are a [wide range of benefits](#benefits) for the network as whole, to users, to miners, and to the ongoing development of Bitmark. Therefore you are securing your own investment.
+You are investing in all aspects of Bitmark, there are a [wide range of benefits](#benefits) for the network as a whole, to users, to miners, and to the ongoing development of Bitmark. Therefore you are securing your own investment.
 
 The amount of BTM you receive per BTC/$ invested is determined entirely by the production cost and the size of your investment in relation to all active investments for that round. The [previous section](#how-much-does-35-of-the-network-hashrate-cost-the-ipm-pool-to-produce) contains an indicative chart of the cost to produce 1 BTM based on network difficulty.
 
