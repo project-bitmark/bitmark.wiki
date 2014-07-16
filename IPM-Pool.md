@@ -95,7 +95,7 @@ Difficulty	Network HR	Pool HR	 	Day Cost	of 1 BTM at RS1,2,3
 ```
 HR = hashrate in MH/s.
 
-RS = [Block Reward Schedule](https://github.com/project-bitmark/bitmark/wiki#block-reward--currency-supply-20-bitmarks) 1,2,3 correlating to 20, 20 and 5 BTM respectively.
+RS = [Block Reward Schedule](https://github.com/project-bitmark/bitmark/wiki#block-reward--currency-supply-20-bitmarks) 1,2,3 correlating to 20, 10 and 5 BTM respectively.
 
 The current Litecoin network difficulty at the time of writing is around 20,000.
 
