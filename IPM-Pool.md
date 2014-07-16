@@ -1,5 +1,17 @@
 # Investor Public Mining (IPM) Pool.
 
+* [Benefits](#benefits)
+* [How many Bitmarks can the IPM pool mine per day?](#how-many-bitmarks-can-the-ipm-pool-mine-per-day)
+* [How does the investment system work?](#how-does-the-investment-system-work)
+* [How is the IPM Pool maximum hashrate calculated?](#how-is-the-ipm-pool-maximum-hashrate-calculated)
+* [How much does 35% of the network hashrate cost the IPM Pool to produce?](#how-much-does-35-of-the-network-hashrate-cost-the-ipm-pool-to-produce)
+* [information-for-investors](#information-for-investors)
+* [Does the Bitmark Foundation have a target donation amount?](#does-the-bitmark-foundation-have-a-target-donation-amount)
+* [How does this benefit me as a miner?](#how-does-this-benefit-me-as-a-miner)
+* [What happens to transaction fees?](#what-happens-to-transaction-fees)
+* [Additional Details](#additional-details)
+* [Where can I find the Bitmark IPM Pool?](#where-can-i-find-the-bitmark-ipm-pool)
+
 IPM defines a fair way of balancing the interests of miners, investors, developers, and users.
 
 It is reasonable to think of the IPM Pool as the opposite of most mining pools. Rather than miners minting currency to exchange for BTC, the IPM pool consists of investors turning BTC in to BTM by cooperatively hiring mining rigs to support the network. This has multiple benefits for all Bitmark parties, and allows Investors to acquire Bitmarks fairly at a price close to that of production.
@@ -90,7 +102,7 @@ The current Litecoin network difficulty at the time of writing is around 20,000.
 
 As difficulty rises we should see more distributed investments, with larger investors migrating towards mining themselves which further distributes network hashing power and aids to phase out the IPM Pool Naturally.
 
-### Information for Investors.
+### Information for Investors
 The IPM Pool gives you a way to acquire an amount of BTM at a price close to the production cost.
 
 You are investing in all aspects of Bitmark, there are a [wide range of benefits](#benefits) for the network as whole, to users, to miners, and to the ongoing development of Bitmark. Therefore you are securing your own investment.
