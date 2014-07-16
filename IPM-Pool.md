@@ -1,4 +1,7 @@
 # Investor Public Mining (IPM) Pool.
+IPM defines a fair way of balancing the interests of miners, investors, developers, and users.
+
+It is reasonable to think of the IPM Pool as the opposite of most mining pools. Rather than miners minting currency to exchange for BTC, the IPM pool consists of investors turning BTC in to BTM by cooperatively hiring mining rigs to support the network. This has multiple benefits for all Bitmark parties, and allows Investors to acquire Bitmarks fairly at a price close to that of production.
 
 * [Benefits](#benefits)
 * [How many Bitmarks can the IPM pool mine per day?](#how-many-bitmarks-can-the-ipm-pool-mine-per-day)
@@ -11,10 +14,6 @@
 * [What happens to transaction fees?](#what-happens-to-transaction-fees)
 * [Additional Details](#additional-details)
 * [Where can I find the Bitmark IPM Pool?](#where-can-i-find-the-bitmark-ipm-pool)
-
-IPM defines a fair way of balancing the interests of miners, investors, developers, and users.
-
-It is reasonable to think of the IPM Pool as the opposite of most mining pools. Rather than miners minting currency to exchange for BTC, the IPM pool consists of investors turning BTC in to BTM by cooperatively hiring mining rigs to support the network. This has multiple benefits for all Bitmark parties, and allows Investors to acquire Bitmarks fairly at a price close to that of production.
 
 ## Benefits
 * **Relatively fast and stable network**: The hashrate contributed by the IPM pool keeps the Bitmark network relatively fast and relatively stable, even when large mining entities like multipools hop on and off the network, since [35% of the target network hashrate](#how-is-the-ipm-pool-maximum-hashrate-calculated) is provided by the IPM pool.
