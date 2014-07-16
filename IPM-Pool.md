@@ -90,6 +90,19 @@ The current Litecoin network difficulty at the time of writing is around 20,000.
 
 As difficulty rises we should see more distributed investments, with larger investors migrating towards mining themselves which further distributes network hashing power and aids to phase out the IPM Pool Naturally.
 
+### Information for Investors.
+The IPM Pool gives you a way to acquire an amount of BTM at a price close to the production cost.
+
+You are investing in all aspects of Bitmark, there are a [wide range of benefits](#benefits) for the network as whole, to users, to miners, and to the ongoing development of Bitmark. Therefore you are securing your own investment.
+
+The amount of BTM you receive per BTC/$ invested is determined entirely by the production cost and the size of your investment in relation to all active investments for that round. The [previous section](#how-much-does-35-of-the-network-hashrate-cost-the-ipm-pool-to-produce) contains an indicative chart of the cost to produce 1 BTM based on network difficulty.
+
+An estimated amount of BTM and the production cost will be displayed before each investment round of 720 blocks begins, with final accurate figures for the round being reported when the round concludes.
+
+Some variance is to be expected as hashing power of the network varies from hour to hour.
+
+You can be assured that the BTM you receive is close to the production cost for all miners on the network during the round. This may differ from market prices, during stale market periods it will be close to the average price, during up trends it will be cheaper, and during down trends it may be higher but this can be offset as the very presence of your investment in the IPM Pool encourages trust in Bitmark.
+
 ### Does the Bitmark Foundation have a target donation amount?
 The Bitmark Foundation aims to acquire 0.250% of the total currency supply in order to support long term development on the project, 70,000 BTM in total.
 
