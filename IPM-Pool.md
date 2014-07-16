@@ -8,7 +8,7 @@ It is reasonable to think of the IPM Pool as the opposite of most mining pools. 
 * [How does the investment system work?](#how-does-the-investment-system-work)
 * [How is the IPM Pool maximum hashrate calculated?](#how-is-the-ipm-pool-maximum-hashrate-calculated)
 * [How much does 35% of the network hashrate cost the IPM Pool to produce?](#how-much-does-35-of-the-network-hashrate-cost-the-ipm-pool-to-produce)
-* [information-for-investors](#information-for-investors)
+* [Information for Investors](#information-for-investors)
 * [Does the Bitmark Foundation have a target donation amount?](#does-the-bitmark-foundation-have-a-target-donation-amount)
 * [How does this benefit me as a miner?](#how-does-this-benefit-me-as-a-miner)
 * [What happens to transaction fees?](#what-happens-to-transaction-fees)
