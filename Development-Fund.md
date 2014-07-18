@@ -2,9 +2,9 @@ Bitmark has [swapped to a Foundation](https://bitcointalk.org/index.php?topic=66
 
 Taxation seemed reasonable, however it [breaks compatibility with existing cryptographic currency software](https://bitcointalk.org/index.php?topic=660544.msg7757958#msg7757958).
 
-We have also suggested an [alternative to IPO for PoW coins](https://bitcointalk.org/index.php?topic=684526.0), which Bitmark may use if approved by the community.
+Bitmark now provides a novel [Investor Public Mining (IPM) Pool](https://github.com/project-bitmark/bitmark/wiki/IPM-Pool), this enables Investors to fairly acquire BTM at a price close to production cost, strengthens the network, and provides a small stream of BTM to the Bitmark Foundation. The benefits are far ranging and we encourage those reviewing Bitmark or creating alternative currencies to consider this model.
 
-### Everything below this line is archived for posterity
+## Everything below this line is archived for posterity
 ***
 
 To incentivize long term active development on the Bitmark Project, a small 0.250% tax (to be confirmed, may decrease, will not increase) on each block generated will be used to fund development and pay for resources.
