@@ -4,7 +4,7 @@ Taxation seemed reasonable, however it [breaks compatibility with existing crypt
 
 Bitmark now provides a novel [Investor Public Mining (IPM) Pool](https://github.com/project-bitmark/bitmark/wiki/IPM-Pool), this enables Investors to fairly acquire BTM at a price close to production cost, strengthens the network, and provides a small stream of BTM to the Bitmark Foundation. The benefits are far ranging and we encourage those reviewing Bitmark or creating alternative currencies to consider this model.
 
-## Everything below this line is archived for posterity
+### Everything below this line is archived for posterity
 ***
 
 To incentivize long term active development on the Bitmark Project, a small 0.250% tax (to be confirmed, may decrease, will not increase) on each block generated will be used to fund development and pay for resources.
