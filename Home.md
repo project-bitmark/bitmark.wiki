@@ -97,4 +97,4 @@ Scrypt. A well balanced proof of work algorithm which is widely supported and fo
 
 ### Contact & Discussion
 * **Developer Contact**: coinsolidation at bitcointalk.org, at gmail.com, and on github.com
-* **Discussion**: check the [latest posts](https://bitcointalk.org/index.php?action=profile;u=343994;sa=showPosts) of coinsolidation on bitcointalk or raise an issue on this project in github.
+* **Discussion**: check the [Bitmark Thread](https://bitcointalk.org/index.php?topic=660544.0) at bitcointalk or raise an issue on this project in github.
