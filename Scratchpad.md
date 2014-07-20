@@ -1,3 +1,13 @@
+Things to Clone or Adapt:
+* [node status](http://salomon.styx.net.pl/)
+* [p2pool node status](https://github.com/johndoe75/p2pool-node-status)
+* [firstbits](http://firstbits.net)
+* [electrum](https://github.com/spesmilo/electrum) and [electrum-server](https://github.com/spesmilo/electrum-server)
+* [insight block explorer](https://github.com/bitpay/insight)
+* [bitcoinj](https://github.com/bitcoinj/bitcoinj)
+* ecommerce plugins
+* 
+
 Thoughts which need fleshed out
 
 * Option to run on Random Port instead of Static.
