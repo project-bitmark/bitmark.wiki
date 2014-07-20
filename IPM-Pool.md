@@ -1,6 +1,8 @@
 # Investor Public Mining (IPM) Pool.
 IPM defines a fair way of balancing the interests of miners, investors, developers, and users.
 
+**UPDATE: A significant and far reaching modification to this proposal has been [proposed on the discussion thread](https://bitcointalk.org/index.php?topic=660544.msg7931153#msg7931153)
+
 It is reasonable to think of the IPM Pool as the opposite of most mining pools. Rather than miners minting currency to exchange for BTC, the IPM pool consists of investors turning BTC in to BTM by cooperatively hiring mining rigs to support the network. This has multiple benefits for all Bitmark parties, and allows Investors to acquire Bitmarks fairly at a price close to that of production.
 
 * [Benefits](#benefits)
