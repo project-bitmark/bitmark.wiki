@@ -10,11 +10,13 @@ It's implementation and usage is similar to clicking Facebook's 'Like' button, n
 
 Reputation systems such as scores, karma, and likes have proven successful, Marks can follow a user around the web, and also real life.
 
-The novel part is that they are backed by currency, they are literally currency as '1 Mark' is '0.001 Bitmark'.
+The point of marking is to associate the feeling of earned value with the word Mark.
 
 The more the marking system is used the higher the value of each single mark.
 
 This adds a layer of competition and incentivization for users, they will compete for marks and watch the value rise. Natural milestones exist, to get 1000 Marks, and later 100, adoption milestones where a mark is worth a cent, then ten.
+
+The novel part is that they are backed by currency, they are literally currency as '1 Mark' is '0.001 Bitmark'. This comes later, when a user realises that they can spend their hard earned marks on something.
 
 **Eventually marking something could be synonymous with paying for something.** Marks are to be earned, each mark earned by an individual adds value to all.
 
@@ -31,6 +33,3 @@ Their available balance to give as marks to others, to withdraw, or to spend is 
 The GetMarked system is to be **royalty free and open source**. It also provides everything needed for services to integrate with GetMarked or Bitmark.
 
 In this manner we can both rapidly grow adoption, stabilize our libraries for services to adopt, and begin the thought process of users considering marks as something to be earned, something with value.
-
-I'd mark that.
-
