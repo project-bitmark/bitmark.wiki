@@ -4,6 +4,8 @@ It is something simple which your friends and family can use.
 
 Reputation is given by the process of 'Marking' giving someone a mark for something they have created or shared.
 
+It's implementation and usage is similar to clicking Facebook's 'Like' button, no complicated crypto currency client to be seen.
+
 Reputation systems such as scores, karma, and likes have proven successful, Marks are a distributed reputation system which can follow a user around the web, and also real life.
 
 The novel part is that they are backed by currency, they are literally currency as '1 Mark' is '0.001 Bitmark'.
