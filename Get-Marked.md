@@ -4,6 +4,8 @@ It is something simple which your friends and family can use.
 
 Reputation is given by the process of 'Marking' giving someone a mark for something they have created or shared.
 
+*For international readers: 'Marking' is like 'Scoring' in English, and a 'Mark' is a 'Score'.*
+
 It's implementation and usage is similar to clicking Facebook's 'Like' button, no complicated crypto currency client to be seen.
 
 Reputation systems such as scores, karma, and likes have proven successful, Marks can follow a user around the web, and also real life.
