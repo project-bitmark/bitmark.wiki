@@ -7,7 +7,7 @@
 * [Block Chain Parameters](#block-chain-parameters)
     1. [Block Time: 120 Seconds (2 Minutes)](#block-time-120-seconds-2-minutes)
     2. [Block Maturity & Difficulty Re-target: 720 Blocks (1 Day)](#block-maturity--difficulty-re-target-720-blocks-1-day)
-    3. [Block Reward & Currency Supply: 20 Coins](#block-reward--currency-supply-20-coins)
+    3. [Block Reward & Currency Supply: 20 Coins](#block-reward--currency-supply-20-bitmarks)
     4. [Proof of Work](#proof-of-work)
 * [Project](#project)
     1. [Development](#development)
