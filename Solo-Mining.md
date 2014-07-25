@@ -42,3 +42,7 @@ Launch your preferred scrypt mining software and point it at
 Where 127.0.0.1 is the ip address of the computer you configured bitmark on in step 1.
 
 Remember to pass in your username and password. Refer to your mining software instructions for details on how to do this.
+
+### Further information
+* The full list of bitmark configuration variables can be found by calling `bitmarkd --help`, or selecting "Command-line options" under the "Help" menu in bitmark-qt.
+* A relatively up to date list of scrypt mining software can be found on [the litecoin wiki](https://litecoin.info/Mining_software)
