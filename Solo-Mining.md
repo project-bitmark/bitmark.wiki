@@ -3,15 +3,15 @@ Bitmark has been crafted to [distribute rewards fairly](https://github.com/proje
 
 You can predict how often you will generate a block **on average** with the following calculation
 
-    (network-hashrate / 720) * your-hashrate = number-of-blocks-per-day
+    (720/network-hashrate) * your-hashrate = number-of-blocks-per-day
 
-As an example, if the `network-hashrate` is 1,270 MH/s, and `your-hashrate` is 3MH/s we can calculate
+As an example, if the `network-hashrate` is 1,270 MH/s, and `your-hashrate` is 6MH/s we can calculate
 
-    (1270 / 720) * 3 = 5.291 blocks per day (5 or 6 blocks)
+    (720/1270) * 3 = 3.4 blocks per day (3 or 4 blocks)
 
 Since you cannot mine a partial block, you should produce either 5 or 6 blocks per day, on average.
 
-Finding blocks is a random occurrence, if you mine for 7 days you should find the average blocks found per day is close to the average you have calculated, but since it is random you may mine 4 on one day, and 7 on another.
+Finding blocks is a random occurrence, if you mine for 7 days you should find the average blocks found per day is close to the average you have calculated, but since it is random you may mine 3 on one day, and 5 on another.
 
 Remember the network hashrate changes often, account for this in your estimations.
 
