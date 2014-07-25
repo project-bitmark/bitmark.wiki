@@ -5,7 +5,7 @@ You can predict how often you will generate a block **on average** with the foll
 
     (network-hashrate / 720) * your-hashrate = number-of-blocks-per-day
 
-As an example, if the network-hashrate is 1,270 MH/s, and your-hashrate is 3MH/s we can calculate
+As an example, if the `network-hashrate` is 1,270 MH/s, and `your-hashrate` is 3MH/s we can calculate
 
     (1270 / 720) * 3 = 5.291 blocks per day (5 or 6 blocks)
 
@@ -29,19 +29,24 @@ Edit your bitmark.conf file to specify the following options
 
 Then run bitmarkd or bitmark-qt.
 
-* server, tells your bitmark client to listen for rpc requests
-* daemon, tells it to run in the background
-* rpcallowip, specifies which ip addresses are allowed to connect to the rpc interface
-* rpcuser and rpcpassword specify the authentication details your mining software must use
+* `server`, tells your bitmark client to listen for rpc requests
+* `daemon`, tells it to run in the background
+* `rpcallowip`, specifies which ip addresses are allowed to connect to the rpc interface
+* `rpcuser` and `rpcpassword` specify the authentication details your mining software must use
 
 ### Step 2: Mine
 Launch your preferred scrypt mining software and point it at
 
     http://127.0.0.1:9266/
 
-Where 127.0.0.1 is the ip address of the computer you configured bitmark on in step 1.
+Where `127.0.0.1` is the ip address of the computer you configured bitmark on in step 1.
+`9266` is the default RPC Port of bitmark, this can be changed if you wish.
 
 Remember to pass in your username and password. Refer to your mining software instructions for details on how to do this.
+
+*Found blocks* you can either call `./bitmard listtransactions` or check your transactions if using bitmark-qt to see a full list of your transactions, including blocks found by the mining process.
+
+*Maturity* Bitmark is configured with a [reward maturity of 721 Blocks](wiki#block-maturity--difficulty-re-target-720-blocks-1-day), roughly 1 day. The reasons behind this decision and others can be found by following the link.
 
 ### Further information
 * The full list of bitmark configuration variables can be found by calling `bitmarkd --help`, or selecting "Command-line options" under the "Help" menu in bitmark-qt.
