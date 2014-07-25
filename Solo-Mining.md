@@ -1,0 +1,44 @@
+## Calculating how many blocks you will mine
+Bitmark has been crafted to [distribute rewards fairly](https://github.com/project-bitmark/bitmark/wiki/Currency#supply-and-distribution) giving solo miners a chance at fairly mining their own blocks.
+
+You can predict how often you will generate a block **on average** with the following calculation
+
+    (network-hashrate / 720) * your-hashrate = number-of-blocks-per-day
+
+As an example, if the network-hashrate is 1,270 MH/s, and your-hashrate is 3MH/s we can calculate
+
+    (1270 / 720) * 3 = 5.291 blocks per day (5 or 6 blocks)
+
+Since you cannot mine a partial block, you should produce either 5 or 6 blocks per day, on average.
+
+Finding blocks is a random occurrence, if you mine for 7 days you should find the average blocks found per day is close to the average you have calculated, but since it is random you may mine 4 on one day, and 7 on another.
+
+Remember the network hashrate changes often, account for this in your estimations.
+
+## Configuring Bitmark
+In order to solo mine you need to configure your Bitmark client to run as a server with it's RPC port open. You may wish to run bitmarkd over the command line, or simply leave bitmark-qt open.
+
+### Step 1: bitmark.conf
+Edit your bitmark.conf file to specify the following options
+
+    rpcuser=your_username
+    rpcpassword=a_very_long_password_here
+    rpcallowip=192.168.1.*
+    daemon=1
+    server=1
+
+Then run bitmarkd or bitmark-qt.
+
+* server, tells your bitmark client to listen for rpc requests
+* daemon, tells it to run in the background
+* rpcallowip, specifies which ip addresses are allowed to connect to the rpc interface
+* rpcuser and rpcpassword specify the authentication details your mining software must use
+
+### Step 2: Mine
+Launch your preferred scrypt mining software and point it at
+
+    http://127.0.0.1:9266/
+
+Where 127.0.0.1 is the ip address of the computer you configured bitmark on in step 1.
+
+Remember to pass in your username and password. Refer to your mining software instructions for details on how to do this.
