@@ -7,7 +7,7 @@ You can predict how often you will generate a block **on average** with the foll
 
 As an example, if the `network-hashrate` is 1,270 MH/s, and `your-hashrate` is 6MH/s we can calculate
 
-    (720/1270) * 3 = 3.4 blocks per day (3 or 4 blocks)
+    (720/1270) * 6 = 3.4 blocks per day (3 or 4 blocks)
 
 Since you cannot mine a partial block, you should produce either 5 or 6 blocks per day, on average.
 
