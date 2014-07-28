@@ -15,7 +15,12 @@
     3. [Contact & Discussion](#contact--discussion)
 
 ## Goals of The Bitmark Project
-Our aim is to create a relatively stable user focussed crypto currency which refines and implements maturing innovations from the crypto currency sector on a shorter timeline than Bitcoin.
+Project Bitmark is a multi faceted project which aims to provide:
+
+1. A **relatively stable cryptographic currency network** which balances the requirements of all parties involved.
+2. A **far reaching adoption initiative** under the guise of novel reputation+currency system called [Marking](https://github.com/project-bitmark/marking/wiki)
+
+This wiki which provides all details pertaining to the software, it's configuration and the rationale of all design decisions.
 
 ### Relatively Stable
 We aim to keep all aspects of Bitmark as stable as possible, whilst encouraging natural growth and wider adoption. This will be achieved by:
