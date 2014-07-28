@@ -1,1 +1,0 @@
-# [getMarked.org](http://getmarked.org/)
