@@ -6,7 +6,7 @@ Things to Clone or Adapt:
 * [insight block explorer](https://github.com/bitpay/insight)
 * [bitcoinj](https://github.com/bitcoinj/bitcoinj)
 * ecommerce plugins
-* 
+* [bitcoind-ncurses](https://github.com/azeteki/bitcoind-ncurses)
 
 Thoughts which need fleshed out
 
