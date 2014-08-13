@@ -7,7 +7,7 @@ Discussion on the Bitmark, Block Reward, Monetary Supply, and Distribution.
 3. **Markbit (MB)**, unit of account, 1000000th of a Bitmark (0.000001 Bitmark), 1000th of a Mark (0.001 Mark), divisible to 2 units of precision (1.00)
 
 ## Supply and Distribution
-Bitmark's block reward has been carefully balanced to distribute less coins to more mining entities.
+[Bitmark's block reward](https://github.com/project-bitmark/bitmark/wiki#block-reward--currency-supply-20-bitmarks) has been carefully balanced to distribute less coins to more mining entities.
 
 The block reward is only 40% of those offered by Bitcoin and Litecoin, whilst the number of rewards per day is 5x Bitcoin, and as many as Bitcoin and Litecoin combined.
 
