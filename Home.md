@@ -40,7 +40,7 @@ We aim to keep all aspects of Bitmark as stable as possible, whilst encouraging 
 ### Maturing Innovations
 * **Refining**: Many alternative crypto currencies feature new innovations, whilst many are marketing hype or unneeded, some come from genuine user requirements. As solutions come to the fore they will either be refined and integrated in to the Bitmark project, or where multiple viable offerings exist the intersection will be well defined and then implemented.
 * **Maturing**: After features have matured in other alternative currencies, we will implement them in Bitmark, initially on the test network, then in a public beta, then in a new major release. We have no need to add things quickly, it's more important that they work as expected and are as refined as possible, with all justifications for adding having been qualified and agreed by the community of users.
-* **Innovating**: With the exception of our user focused innovations around the API and UI, we do not aim to innovate. Rather we aim to refine or standardize innovations and bring them to you from the alternative coin community as mature offerings, before they hit bitcoin.
+* **Innovating**: With the exception of our [usability focussed innovations around the API](http://bitmarknews.com/2014/08/25/bitmarks-future-the-power-of-the-api/), we do not aim to pointlessly innovate. Rather we aim to refine or standardize useful innovations and bring them to you from the alternative coin community as mature offerings.
 
 ## Block Chain Parameters
 
@@ -78,12 +78,12 @@ Slow block halving reduces urgency to mine and allows more natural growth and ad
 
 Interim half steps have been introduced to limit the impact of the block reward reduction events, whilst still ensuring there is an event which occurs every 18 months.
 
-**Block Reward Rationale**: For a currency to be viable, a single unit must be able to be perceived as having value, as such a large amount of currency entering the network daily can only be detrimental over time. Bitcoin achieved a steady flow of new coins on a daily basis, and that is [a model we hope to improve on](https://github.com/coinsolidation/bitmark/wiki/Currency#supply-and-distribution), most successful coins to date have had a monetary supply of 84m or less. We suggest that humans tend to prefer whole numbers, and feel more comfortable working with smaller integers on a daily basis. 
+**Block Reward Rationale**: For a currency to be viable, a single unit must be able to be perceived as having value, as such a large amount of currency entering the network daily can only be detrimental over time. Bitcoin achieved a steady flow of new coins on a daily basis, and that is [a model we hope to improve on](https://github.com/project-bitmark/bitmark/wiki/Currency#supply-and-distribution), most successful coins to date have had a monetary supply of 84m or less. We suggest that humans tend to prefer whole numbers, and feel more comfortable working with smaller integers on a daily basis. 
 
-Over a 20 year period, and considering moves over time to display currency as [Marks or Markbits](https://github.com/coinsolidation/bitmark/wiki/Currency#unit-terminology) this should ensure block rewards stay within the bounds of easily identifiable amounts.
+Over a 20 year period, and considering moves over time to display currency as [₥ (Marks) or Markbits](https://github.com/project-bitmark/bitmark/wiki/Currency#unit-terminology) this should ensure block rewards stay within the bounds of easily identifiable amounts.
 
 ### Proof Of Work
-Scrypt. A well balanced proof of work algorithm which is widely supported and for which hardware support is maturing. Large investment has been made by the mining community, and continues to be made. Whilst there are benefits to both Proof of Stake and multiple algorithm approaches, we feel that Scrypt PoW and the [balanced coin release schedule](https://github.com/coinsolidation/bitmark/wiki/Currency#supply-and-distribution) which can be achieved with long term block rewards is the most suitable for this long term project. With an abundance of mining hardware available already it should also ensure a healthy network from the start.
+Scrypt. A well balanced proof of work algorithm which is widely supported and for which hardware support is maturing. Large investment has been made by the mining community, and continues to be made. Whilst there are benefits to both Proof of Stake and multiple algorithm approaches, we feel that Scrypt PoW and the [balanced coin release schedule](https://github.com/project-bitmark/bitmark/wiki/Currency#supply-and-distribution) which can be achieved with long term block rewards is the most suitable for this long term project. With an abundance of mining hardware available already it should also ensure a healthy network from the start.
 
 ## Project
 
@@ -94,9 +94,9 @@ Scrypt. A well balanced proof of work algorithm which is widely supported and fo
 * **Public Domain**: All code, specifications, and notes will be released in the public domain, using the unlicense or creative commons where applicable. Anybody is free to use anything created in this project for any purpose, including competition.
 * **Team**: Initially there is one core developer, hopefully supported by the community, with others coming on board as the project grows.
 * **Satoshi's Right**: The initial developer reserves the right to follow Satoshi's lead, anonymously maturing the Bitmark Project and development team over the period of some years before bowing out gracefully and leaving it to the community / proven team to carry on as they see fit.
-* **Project Target**: To become a [daily use currency](https://github.com/project-bitmark/marking/wiki) that runs parallel to Bitcoin and the alternative currencies, identifying and maturing candidate features before rolling them out to an extensive user base on a quicker timeline.
+* **Project Target**: To become a [daily use currency](https://github.com/project-bitmark/marking/wiki) that runs parallel to Bitcoin and the alternative currencies, identifying and maturing candidate features before rolling them out to an extensive user base on a quicker timeline. This target will mainly be facilitated by the roll out of [Marking](https://github.com/project-bitmark/marking/wiki).
 
 
 ### Contact & Discussion
-* **Developer Contact**: [Mark Pfennig](mailto:coinsolidation@gmail.com) or on the [#bitmark IRC channel](http://webchat.freenode.net/?channels=bitmark)
+* **Developer Contact**: [Mark Pfennig](mailto:mark@bitmark.co) or on the [#bitmark IRC channel](http://webchat.freenode.net/?channels=bitmark)
 * **Discussion**: check the [Bitmark Discussion Thread](https://bitcointalk.org/index.php?topic=660544.0) or raise an issue on this project in github.
