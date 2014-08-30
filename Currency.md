@@ -3,7 +3,7 @@ Discussion on the Bitmark, Block Reward, Monetary Supply, and Distribution.
 
 ## Unit Terminology
 1. **Bitmark (BTM)**, a whole coin, divisible to 8 units of precision (1.00000000)
-2. **Mark ([₥](https://github.com/project-bitmark/bitmark/wiki/Mark-Currency-Symbol-%E2%82%A5) or MARK)**, unit of account, 1000th of a Bitmark (0.001 Bitmark), divisible to 5 units of precision (1.00000)
+2. **Mark ([₥](https://github.com/project-bitmark/bitmark/wiki/Mark-Currency-Symbol-%E2%82%A5))**, unit of account, 1000th of a Bitmark (0.001 Bitmark), divisible to 5 units of precision (1.00000)
 3. **Markbit (MB)**, unit of account, 1000000th of a Bitmark (0.000001 Bitmark), 1000th of a Mark (0.001 Mark), divisible to 2 units of precision (1.00)
 
 ## Supply and Distribution
