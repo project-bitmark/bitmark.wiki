@@ -39,4 +39,3 @@ Thoughts which need fleshed out
 * simplicity first, the network only needs to prevent against double spends, if it does that, and people can interface easily, it works.
 * discuss starting with a fixed reasonable transaction fee
 * make block chain downloads available at each checkpoint?
-* ...
