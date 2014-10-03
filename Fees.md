@@ -11,7 +11,7 @@ Transactions with higher priority and higher fees are given preference. For more
 
 The dust limit is 0.00000545 (0.00545₥), any amount lower than this is considered spam.
 
-### Best Practise
+### Best Practice (October 2014)
 
 Try to keep on chain transactions above 10₥, and apply a fee greater than 0.05₥ per 1000 bytes.
 
