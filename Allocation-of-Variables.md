@@ -17,9 +17,9 @@ Client Name:
 Address Prefixes:
 * 85 (b) Bitmark pubkey hash
 * 5 Bitmark script hash
-* 73 (B) Bitmark Private key (for uncompressed pubkey)
-* 73 Bitmark Private key (for compressed pubkey)
+* 213 (8) Bitmark Private key (0.9.3+)
+* 73 (B) Bitmark Private key (legacy)
 * 130 (u) Bitmark testnet pubkey hash
 * 196 Bitmark Testnet script hash
-* 185 (U) Bitmark Testnet Private key (for uncompressed pubkey)
-* 185 Bitmark Testnet Private key (for compressed pubkey)
+* 258 Bitmark Testnet Private key (0.9.3+)
+* 185 Bitmark Testnet Private key (legacy)
