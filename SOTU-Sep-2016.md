@@ -57,4 +57,6 @@ We would also like to extend outreach via social media and form more partnership
 
 We feel that the project has gone from uncertain to stable in the last 6 months, and we would like to consolidate that in terms of price and mining, so that we can be in the Scrypt tier around 2nd place behind litecoin, with a long term goal to compete with litecoin on hashing.
 
-After the website goes live, roughly 2 weeks later will see the release of the marking API and klaranet v2.0.  After that everyone in the community is invited to help plan the next 6 months of releases.  Roughly culminating around the equinox of April next year, in a 6 month cycle.  Many different pieces will be on the table.  Developers are invited in early November to help shape the future of bitcoin technology!
+After the website goes live, roughly 2 weeks later will see the release of the marking API and klaranet v2.0.  After that everyone in the community is invited to help plan the next 6 months of releases.  Roughly culminating around the equinox of April next year, in a 6 month cycle.  Many different pieces will be on the table.  Developers are invited in early November to help shape the future of bitcoin technology!  
+
+If you are interested in learning more about bitmark, please visit our community on [slack](https://projectbitmark.slack.com/messages/@markme/details/)!
