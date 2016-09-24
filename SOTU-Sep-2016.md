@@ -35,7 +35,7 @@ The stated [goal](https://github.com/project-bitmark/bitmark/wiki#project) of bi
 
 > Project Target: To become a daily use currency that runs parallel to Bitcoin and the alternative currencies, identifying and maturing candidate features before rolling them out to an extensive user base on a quicker time line. This target will mainly be facilitated by the roll out of Marking.
 
-I think it is fairly safe to say that goal has been achieved, all be it in a limited environment, namely poloniex.  The next step from this proof of concept it so take that winning formula, and extend it to a wider audience.
+I think it is fairly safe to say that goal has been achieved, all be it in a limited environment, namely poloniex.  The next step from this proof of concept it so take that winning formula, and extend it to a wider audience.  We would like to position the project as a leader in next generation identity and reputation systems on the web.
 
 For myself, I have been working on a number of application layer projects that will enable marking.  If you're a coder you can follow my [check ins](https://github.com/melvincarvalho) which happen on a daily basis.  The individual items are too numerous to name, but I will mention version 0.1 (early alpha) of [webcredits](http://webcredits.org/), which aims to be a highly scalable API for marking.  And the slack and IRC bot, [klaranet](https://klaranet.com/), which enables realtime marking over IM.
 
