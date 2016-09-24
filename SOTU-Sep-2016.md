@@ -53,4 +53,6 @@ Additionally I have built a layer on top of webcredits, named quantum payments, 
 
 We would also like to extend outreach via social media and form more partnerships with communities that might like to try marking.  Volunteers on this front are most welcome, and we will try to lay out a set of guidelines as to how it is possible to contribute.
 
+We feel that the project has gone from uncertain to stable in the last 6 months, and we would like to consolidate that in terms of price and mining, so that we can be in the Scrypt teir around 2nd place behind litecoin, with a long term goal to compete with litecoin on hashing.
+
 After the website goes live, roughly 2 weeks later will see the release of the marking API and klaranet v2.0.  After that everyone in the community is invited to help plan the next 6 months of releases.  Roughly culminating around the equinox of April next year, in a 6 month cycle.  Many different pieces will be on the table.  Developers are invited in early November to help shape the future of bitcoin technology!
