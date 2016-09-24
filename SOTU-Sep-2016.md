@@ -6,7 +6,7 @@
 
 ## Summary
 
-6 months ago, I was asked by our project manager, Victor, and the community, to look after the bitmark code base, and in the process, becoming lead developer.  I was in two minds, as the project was at a relative low point, due to the vacuum left by the original founder leaving the project.  It has turned out to be a good decision.  While the project has had its ups and downs in the last 6 months, I would say that the good has squarely outweighed the bad, and project bitmark is not only back on its feet again, but is starting to reignite the promise and potential many saw at the start of the project.  
+6 months ago, I was asked by our project manager, Victor (aka medic), and the community, to look after the bitmark code base, and in the process, becoming lead developer.  I was in two minds, as the project was at a relative low point, due to the vacuum left by the original founder leaving the project.  It has turned out to be a good decision.  While the project has had its ups and downs in the last 6 months, I would say that the good has squarely outweighed the bad, and project bitmark is not only back on its feet again, but is starting to reignite the promise and potential many saw at the start of the project.  
 
 I will expand in more detail below, talking about the last 6 months, where we are now, and what the future holds.
 
@@ -37,7 +37,7 @@ The stated [goal](https://github.com/project-bitmark/bitmark/wiki#project) of bi
 
 I think it is fairly safe to say that goal has been achieved, all be it in a limited environment, namely poloniex.  The next step from this proof of concept it so take that winning formula, and extend it to a wider audience.
 
-For myself, I have been working on a number of application layer projects that will enable marking.  Far too many to name, but I will mention version 0.1 (early alpha) of [webcredits](http://webcredits.org/), which aims to be a highly scalable API for marking.  And the slack and IRC bot, [klaranet](https://klaranet.com/), which enables realtime marking over IM.
+For myself, I have been working on a number of application layer projects that will enable marking.  If you're a coder you can follow my [check ins](https://github.com/melvincarvalho) which happen on a daily basis.  The individual items are too numerous to name, but I will mention version 0.1 (early alpha) of [webcredits](http://webcredits.org/), which aims to be a highly scalable API for marking.  And the slack and IRC bot, [klaranet](https://klaranet.com/), which enables realtime marking over IM.
 
 We are currently, IMHO, the coin best placed to take advantage of the next generation features of the web, such as the semantic web, linked data, and social linked data.  A lot work has been done with the [W3C](https://www.w3.org/) in order to create a standardized framework that can scale to billions of users and trillions of devices.  We will continue to standardize with the [Web Payments Community Group](https://www.w3.org/community/webpayments/) and the [Block Chain Community Group](https://www.w3.org/community/blockchain/).
 
