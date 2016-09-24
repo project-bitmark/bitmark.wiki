@@ -14,7 +14,7 @@ I will expand in more detail below, talking about the last 6 months, where we ar
 
 **Disclaimer**:  while the price is one important aspect of any crypto currency, I would encourage anyone interested in the project to judge it primarily by _other_ metrics.  Namely, number of users, active users, project activity and actual code.  As not everyone can be expected to know all of these things, I will try and give a summary.  Please do fact check anything and everything I write, and come to your own conclusions!
 
-Over the past 6 months we have seen a general increase of both price and market cap.  In terms of the latter, regaining previous highs, and passing the $1,000,000 market cap milestone, for the first time!  The coin itself is relatively unique in the crypto currency world in that it has done thing the hard way.  Namely, no Initial Coin Offering, no premine, no big hype, just organic growth and word or mouth.  The advantage of this is that it's a fair way to allow as many people to become early adopters as possible.  With still less than 10% of the free float on the market, there is still room for a wide distribution.
+Over the past 6 months we have seen a general increase of both price and market cap.  In terms of the latter, regaining previous highs, and passing the $1,000,000 market cap milestone, for the first time!  The coin itself is relatively unique in the crypto currency world in that it has done things the hard way.  Namely, no Initial Coin Offering, no premine, no big hype, just organic growth and word or mouth.  The advantage of this is that it's a fair way to allow as many people to become early adopters as possible.  With still less than 10% of the free float on the market, there is still room for a wide distribution.
 
 Mining has been also been quite healthy.  Having gone from long periods with no blocks mined, something that I think no one was happy about, bitmark has achieved varied mining, and at one point in the cycle being the #2 coin in the Scrypt category.  While that is something to cheer about, it is also slightly illusory.  Mining has also been inconsistent.  And there is one main reason for this.  [Coinwarz](http://www.coinwarz.com/cryptocurrency).  
 
@@ -41,13 +41,13 @@ For myself, I have been working on a number of application layer projects that w
 
 We are currently, IMHO, the coin best placed to take advantage of the next generation features of the web, such as the [semantic web](https://en.wikipedia.org/wiki/Semantic_Web), [linked data](https://en.wikipedia.org/wiki/Linked_data), and [social linked data](https://github.com/solid/solid).  A lot work has been done with the [W3C](https://www.w3.org/) in order to create a standardized framework that can scale to billions of users and trillions of devices.  We will continue to standardize with the [Web Payments Community Group](https://www.w3.org/community/webpayments/) and the [Block Chain Community Group](https://www.w3.org/community/blockchain/).
 
-Bitmark has always been remarkable in the top 100 coins in that it is the only coin not to have a [website](http://www.bitmark.io/)!  The community took it upon itself to autonomously rectify this, which awesome.
+Bitmark has always been remarkable in the top 100 coins in that it is the only coin not to have a [website](http://www.bitmark.io/)!  The community took it upon itself to autonomously rectify this, which is awesome.
 
 ![](https://files.gitter.im/project-bitmark/bitmark/3thP/thumb/roadmap.png)
 
 ## The Future
 
-The ultimate long-term goal of bitmark is to enable universal marking and micro payments on any device and in any browser.  While this might sound far fetched, I think it is a more achievable goal than many realize.  The browser is missing a layer that allows easy micro payments and hopefully through easy to install proof of concept browser vendors will realize the value add that is possible to users.  These proofs of concept are already working in early stages.
+The ultimate long-term goal of bitmark is to enable universal marking and micro payments on any device and in any browser.  While this might sound far fetched, I think it is a more achievable goal than many realize.  The browser is missing a layer that allows easy micro payments and hopefully through an easy to install proof of concept browser, vendors will realize the value add that is possible to users.  These proofs of concept are already working in early stages.
 
 Having monitored several successful projects in the open source world.  One stands out as procedurally of very high class.  [Ubuntu](http://www.ubuntu.com/).  Ubuntu is the most successful linux distribution but the process is one that works very well.  Namely, a [release](https://wiki.ubuntu.com/YakketyYak/ReleaseSchedule) cycle every October and April, a [code of conduct](https://github.com/project-bitmark/code-of-conduct), and with a clear road map of what can be achieved in each cycle.
 
