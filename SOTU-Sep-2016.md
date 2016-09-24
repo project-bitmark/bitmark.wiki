@@ -37,7 +37,7 @@ The stated [goal](https://github.com/project-bitmark/bitmark/wiki#project) of bi
 
 I think it is fairly safe to say that goal has been achieved, all be it in a limited enironment, namely poloniex.  The next step from this proof of concept it so take that winning formular, and extend it to a wider audience.
 
-For myself, I have been working on a number of application layer projects that will enable marking.  Far too many to name, but I will mention version 0.1 (early alpha) of [webcredits](http://webcredits.org/), which aims to be a highly scalable API for marking.  And the slack and IRC bot, [klaranet](https://klaranet.com/), which enables realtime marking over IM.  Additionally I have built a layer on top of webcredits, named quantum payments, which enables arbitrary modular use cases such as decentralized deposits, withdrawals, streaming media and much more.
+For myself, I have been working on a number of application layer projects that will enable marking.  Far too many to name, but I will mention version 0.1 (early alpha) of [webcredits](http://webcredits.org/), which aims to be a highly scalable API for marking.  And the slack and IRC bot, [klaranet](https://klaranet.com/), which enables realtime marking over IM.
 
 Bitmark has always been remarkable in the top 100 coins in that it is the only coin not to have a [website](http://www.bitmark.io/)!  The community took it upon itself to autonomously rectify this, which awesome.
 
@@ -48,6 +48,8 @@ Bitmark has always been remarkable in the top 100 coins in that it is the only c
 The ultimate long-term goal of bitmark is to enable universal marking and micro payments on any device and in any browser.  While this might sound far fetched, I think it is a more achievable goal than many realize.  The browser is missing a layer that allows easy micro payments and hopefully through easy to install proof of concept browser vendors will realize the value add that is possible to users.  These proofs of concept are already working in early stages.
 
 Having monitored several successful projects in the open source world.  One stands out as procedurally of very high class.  [Ubuntu](http://www.ubuntu.com/).  Ubuntu is the most successful linux distribution but the process is one that works very well.  Namely, a [release](https://wiki.ubuntu.com/YakketyYak/ReleaseSchedule) cycle every October and April, with a clear roadmap of what can be achieved in each cycle.
+
+Additionally I have built a layer on top of webcredits, named quantum payments, which enables arbitrary modular use cases such as decentralized deposits, withdrawals, streaming media and much more.  Part of this is a [bot](https://github.com/solid-live/solidbot) that is able to crawl the web and look for content that is suitable to be marked.  Preliminary tests tell me that it is possible to crawl 20 pages per second which equates to around half a billion per year, on a mid range home PC.  The aim is to make this into a distributed content search engine.
 
 We would also like to extend outreach via social media and form more partnerships with communities that might like to try marking.  Volunteers on this front are most welcome, and we will try to lay out a set of guidelines as to how it is possible to contribute.
 
