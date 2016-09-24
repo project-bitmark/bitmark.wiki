@@ -39,6 +39,8 @@ I think it is fairly safe to say that goal has been achieved, all be it in a lim
 
 For myself, I have been working on a number of application layer projects that will enable marking.  Far too many to name, but I will mention version 0.1 (early alpha) of [webcredits](http://webcredits.org/), which aims to be a highly scalable API for marking.  And the slack and IRC bot, [klaranet](https://klaranet.com/), which enables realtime marking over IM.
 
+We are currently, IMHO, the coin best placed to take advantage of the next generation features of the web, such as the semantic web, linked data, and social linked data.  Alot work has been done with the [W3C](https://www.w3.org/) in order to create a standardized framework that can scale to billions of users and trillions of devices.  We will continute to standardize with the [Web Payments Community Group](https://www.w3.org/community/webpayments/) and the [Block Chain Community Group](https://www.w3.org/community/blockchain/).
+
 Bitmark has always been remarkable in the top 100 coins in that it is the only coin not to have a [website](http://www.bitmark.io/)!  The community took it upon itself to autonomously rectify this, which awesome.
 
 ![](https://files.gitter.im/project-bitmark/bitmark/3thP/thumb/roadmap.png)
