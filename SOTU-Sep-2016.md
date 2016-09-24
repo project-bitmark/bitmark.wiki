@@ -6,7 +6,7 @@
 
 ## Summary
 
-6 months ago, I was asked by our project manager, Victor (aka medic), and the community, to look after the bitmark code base, and in the process, becoming lead developer.  I was in two minds, as the project was at a relative low point, due to the vacuum left by the original founder leaving the project.  It has turned out to be a good decision.  While the project has had its ups and downs in the last 6 months, I would say that the good has squarely outweighed the bad, and project bitmark is not only back on its feet again, but is starting to reignite the promise and potential many saw at the start of the project.  
+6 months ago, I was asked by our project manager, Victor (aka medic), and the community, to look after the bitmark code base, and in the process, becoming lead developer.  I was in two minds, as the project was at a relative low point, due to the vacuum left by the original founder leaving the project.  It has turned out to be a good decision.  While the project has had its ups and downs in the last 6 months, I would say that the good has squarely outweighed the bad, and project bitmark is not only back on its feet again, but is starting to reignite the promise and potential [many saw](https://www.youtube.com/watch?v=wl4rnEguL2w&feature=youtu.be) at the start of the project.  
 
 I will expand in more detail below, talking about the last 6 months, where we are now, and what the future holds.
 
