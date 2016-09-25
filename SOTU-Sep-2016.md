@@ -59,4 +59,4 @@ We feel that the project has gone from uncertain to stable in the last 6 months,
 
 After the website goes live, roughly 2 weeks later will see the release of the marking API and klaranet v2.0.  After that everyone in the community is invited to help plan the next 6 months of releases.  Roughly culminating around the equinox of April next year, in a 6 month cycle.  Many different pieces will be on the table.  Developers are invited in early November to help shape the future of bitmark technology!  
 
-If you are interested in learning more about bitmark, please visit our community on [slack](https://projectbitmark.slack.com/messages/@markme/details/)!
+If you are interested in learning more about bitmark, please visit our community on [slack](https://projectbitmark.slack.com/messages/general/details/)!
