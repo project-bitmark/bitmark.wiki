@@ -1,6 +1,8 @@
 # White Papers and Standards
 
-The following is a collection of white papers and standards that will be used to scale bitmark to the web.  Benefits include:
+The following is a collection of white papers and standards that will be used to scale bitmark to the web.   The aim is to become the leading crypto currency focused on linked data, the semantic web, decentralized identity and trust / reputation systems.  
+
+Benefits include:
 
 - [x] Decentralized Identity 
 - [ ] Web Based Smart Contracts
