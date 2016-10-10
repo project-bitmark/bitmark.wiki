@@ -12,6 +12,10 @@ The following is a collection of white papers and standards that will be used to
 
 ## Webscale, Fit for Purpose Blockchains
 
+### Abstract
+
+At some point in the next 5-10 years there will be tens to hundreds of thousands of blockchains. Like databases today, each blockchain will be specifically tuned to its problem domain. There will also be a need for standards related to how these systems interoperate. Successful standards (e.g. TCP, IP, JSON, HTML) tend to be layered, modular, and solve a fairly small problem domain. This paper explores the types of modular standards that may be useful in a predicted future blockchain ecosystem containing tens to hundreds of thousands of interoperable blockchains.
+
 https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-fall2016/blob/master/topics-and-advance-readings/fit-for-purpose-blockchains.md
 
 * Status: Proposed, with implementation
@@ -19,7 +23,33 @@ https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-fall2016/blob/maste
 
 ## WebID identity and Discovery
 
+### Abstract
+
+WebID is a decentralized identity system where agents are donated by an HTTP URI with a fragment id, creating a decentralized web of trust.  It is easily extensible to allow any type of URI.
+
 https://www.w3.org/2005/Incubator/webid/spec/identity/
 
 * Status: Complete, with implementations
 * Standard Group: [W3C Blockchain CG](https://www.w3.org/community/blockchain/)
+
+## Webcredits
+
+### Abstract
+
+Webcredits is an extremely simple way to model decentralized payments, balances and wallets on the world wide web, using Linked Data. This specification deals with credits between counterparites, a ledger that stores balances, and a wallet to allow discovery.
+
+https://webcredits.github.io/spec/
+
+* Status: Proof of concept, with implementation
+* Standard Group: [W3C Payments CG](https://www.w3.org/community/webpayments/)
+
+## Solid
+
+### Abstract
+
+Solid (derived from "social linked data") is a proposed set of conventions and tools for building decentralized Web applications based on Linked Data principles. Solid is modular and extensible. It relies as much as possible on existing W3C standards and protocols.
+
+https://github.com/solid/solid
+
+* Status: v0.6 Complete, with implementations
+* Standards Group: [W3C Read Write Web Community Group](https://www.w3.org/community/rww/)
