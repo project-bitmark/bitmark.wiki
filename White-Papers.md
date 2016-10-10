@@ -11,6 +11,7 @@ Benefits include:
 - [ ] Decentralized storage and transport
 - [ ] Decentralized Reputation and web of trust
 - [ ] Linking to other web based eco systems (e.g. chat, social networks, media) via the Semantic Web
+- [ ] Browser integration
 
 ## Webscale, Fit for Purpose Blockchains
 
