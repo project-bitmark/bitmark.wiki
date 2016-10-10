@@ -14,8 +14,12 @@ The following is a collection of white papers and standards that will be used to
 
 https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-fall2016/blob/master/topics-and-advance-readings/fit-for-purpose-blockchains.md
 
+* Status: Proposed, with implementation
+* Standards Group: [W3C WebID CG](https://www.w3.org/community/webid/)
+
 ## WebID identity and Discovery
 
 https://www.w3.org/2005/Incubator/webid/spec/identity/
 
-Status: Proposed, with implementation, W3C Blockchain CG
+* Status: Complete, with implementations
+* Standard Group: [W3C Blockchain CG](https://www.w3.org/community/blockchain/)
