@@ -22,7 +22,7 @@ At some point in the next 5-10 years there will be tens to hundreds of thousands
 Link : https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-fall2016/blob/master/topics-and-advance-readings/fit-for-purpose-blockchains.md
 
 * Status: Proposed, with implementation
-* Standards Group: [W3C WebID CG](https://www.w3.org/community/webid/)
+* Standards Group: [W3C Blockchain CG](https://www.w3.org/community/blockchain/)
 
 ## WebID identity and Discovery
 
@@ -33,7 +33,7 @@ WebID is a decentralized identity system where agents are donated by an HTTP URI
 Link : https://www.w3.org/2005/Incubator/webid/spec/identity/
 
 * Status: Complete, with implementations
-* Standard Group: [W3C Blockchain CG](https://www.w3.org/community/blockchain/)
+* Standard Group: [W3C WebID CG](https://www.w3.org/community/webid/)
 
 ## Webcredits
 
