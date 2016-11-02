@@ -2,9 +2,9 @@ This page is for work that is ready to be tested, released, or in progress
 
 Please supply your name and the work item
 
-### melvincarvalho (Melvin Carvalho)
+## melvincarvalho (Melvin Carvalho)
 
-Working on (unsorted)
+### Working on (unsorted)
 * Bitmark passport (WebID)
 * Bitmark storage (solid)
 * Bitmark white papers
@@ -21,4 +21,7 @@ Working on (unsorted)
 * Oversee core
 * Decentralized marking
 * Browser integration
-* 
+
+### Ready to release
+
+### Aim to release in next cycle
