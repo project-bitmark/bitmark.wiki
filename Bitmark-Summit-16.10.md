@@ -14,7 +14,9 @@ By the end of the week we will hopefully have a plan of whats been released, wha
 
 ### Links
 
-* https://github.com/project-bitmark/bitmark/wiki/Work-In-Progress
+* https://github.com/project-bitmark/bitmark/wiki/Work-In-Progress Work in Progress
+* https://github.com/project-bitmark/bitmark/wiki/White-Papers White Papers
+* [https://wiki.ubuntu.com/ZestyZapus/DraftReleaseSchedule] Template for Release Schedule 
 
 ### Planning
 
