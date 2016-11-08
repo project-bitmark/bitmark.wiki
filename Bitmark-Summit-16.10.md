@@ -24,7 +24,7 @@ General topics
 * Coin development (new algorithm)
 * Website (is there anything we would like to add)
 * Marking (APIs and apps)
-
+* Architecture and White Papers (In progress, see above)
 
 ### Collaboration
 
