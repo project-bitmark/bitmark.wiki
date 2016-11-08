@@ -27,9 +27,11 @@ General topics
 * Website (is there anything we would like to add)
 * Marking (APIs and apps)
 * Architecture and White Papers (In progress, see above)
+* Roadmap and release schedule (see above, need to curate feature lists)
 
 ### Collaboration
 
+(dbkeys)
 pull request in from @bitbumper and I ... nothing major yet. Just added "monesupply" to the getinfo command and abbreviation synonyms for the RPC commands, to facilitate typing ...
 
 https://github.com/project-bitmark/bitmark/pull/12
