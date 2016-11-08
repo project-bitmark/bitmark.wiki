@@ -20,7 +20,7 @@ By the end of the week we will hopefully have a plan of whats been released, wha
 
 General topics
 
-* Partnerships (poloniex, new identified)
+* Partnerships (poloniex, superNET, klaranet) -- can we identify more | does someone want to work on this?
 * Coin development (new algorithm)
 * Website (is there anything we would like to add)
 * Marking (APIs and apps)
