@@ -1,4 +1,4 @@
-# Summit will take place online (due to election) will close weekend of 12th November
+# Summit will take place online will close (due to election) slightly later on weekend of 12th November
 
 For anyone that would like to participate this week we will have our online developer summit.  The broad aims topics are :
 - Collaboration
