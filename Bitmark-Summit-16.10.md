@@ -14,7 +14,7 @@ By the end of the week we will hopefully have a plan of whats been released, wha
 
 ### Links
 
-[[Work_In_Progress]]
+* https://github.com/project-bitmark/bitmark/wiki/Work-In-Progress
 
 ### Ideas
 
