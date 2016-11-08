@@ -51,3 +51,7 @@ https://github.com/project-bitmark/bitmark/pull/12
 
 I think we need to emphasize partnerships. This would include implementing marking with more exchanges and working with other coin developers (sia/ storj) in leveraging their technology with BTM
 3:01 we need specified teams and deadlines
+
+(melvincarvalho)
+
+So I spoke to the decentralized storage folks at Solid yesterday and they told me a way ti integrate quotas, which I want to tie to credits, that would allow features similar to storj / maidsafe, also ability to earn marks by using your spare hard disk or bandwidth at home.  I think that's something I can work on.
