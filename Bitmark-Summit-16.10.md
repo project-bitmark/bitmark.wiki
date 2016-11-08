@@ -16,6 +16,22 @@ By the end of the week we will hopefully have a plan of whats been released, wha
 
 * https://github.com/project-bitmark/bitmark/wiki/Work-In-Progress
 
+### Planning
+
+General topics
+
+* Partnerships (poloniex, new identified)
+* Coin development (new algorithm)
+* Website (is there anything we would like to add)
+* Marking (APIs and apps)
+
+
+### Collaboration
+
+pull request in from @bitbumper and I ... nothing major yet. Just added "monesupply" to the getinfo command and abbreviation synonyms for the RPC commands, to facilitate typing ...
+
+https://github.com/project-bitmark/bitmark/pull/12
+
 ### Ideas
 
 (fdcanda)
