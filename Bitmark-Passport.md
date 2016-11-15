@@ -10,9 +10,9 @@ Bitmark passport is a decentralized Web 3.0 Identity that is controlled by the u
 
 Many different types of authentication are supported as listed below.
 
-### WebID TLS
+### 1. WebID TLS
 
-[WebID TLS](https://www.w3.org/2005/Incubator/webid/spec/tls/) is a strong authentication protocol based on X.509.  It has the advantage of strong private keys controlled by the user, and is compatible with all modern browsers.
+[WebID TLS](https://www.w3.org/2005/Incubator/webid/spec/tls/) is a strong authentication protocol based on X.509.  It has the advantage of strong private keys controlled by the user, and is compatible with all modern browsers.  It is the first auth method supported by bitmark passport, but there will be many more.
 
 #### Generating a key pair
 
