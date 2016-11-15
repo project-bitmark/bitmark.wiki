@@ -14,3 +14,7 @@ Many different types of authentication are supported as listed below.
 
 [WebID TLS](https://www.w3.org/2005/Incubator/webid/spec/tls/) is a strong authentication protocol based on X.509.  It has the advantage of strong private keys controlled by the user, and is compatible with all modern browsers.
 
+## Identity Providers
+
+Currently recommended Identity Providers:
+* https://databox.me/ (MIT) ([source code](https://github.com/solid/node-solid-server))
