@@ -14,6 +14,12 @@ Many different types of authentication are supported as listed below.
 
 [WebID TLS](https://www.w3.org/2005/Incubator/webid/spec/tls/) is a strong authentication protocol based on X.509.  It has the advantage of strong private keys controlled by the user, and is compatible with all modern browsers.
 
+#### Generating a key pair
+
+Key pairs are typically based on 2048 bit RSA keys that live inside an X.509 certificate.  Most identity providers allow generation of a key pair or it can be done manually.
+
+openssl can also be used to create a key pair
+
 ## Identity Providers
 
 Currently recommended Identity Providers:
