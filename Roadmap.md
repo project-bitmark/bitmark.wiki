@@ -1,6 +1,10 @@
-## Please see
+## Roadmap
 
-https://fdcanada.ca/bitmark/roadmap.php
+* https://fdcanada.ca/bitmark/roadmap.php
+
+## Release Schedule Template
+
+* https://wiki.ubuntu.com/ZestyZapus/DraftReleaseSchedule
 
 ## Dates of note
 
