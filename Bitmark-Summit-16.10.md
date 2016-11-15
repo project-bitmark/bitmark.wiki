@@ -28,6 +28,8 @@ General topics
 * Marking (APIs and apps)
 * Architecture and White Papers (In progress, see above)
 * Roadmap and release schedule (see above, need to curate feature lists)
+* Roadmap skeleton : https://fdcanada.ca/bitmark/roadmap.php
+* Roadmap wiki : [[Roadmap]]
 
 ### Collaboration
 
@@ -41,7 +43,7 @@ https://github.com/project-bitmark/bitmark/pull/12
 (fdcanda)
 
 1 / Bitmark CoreBitmark must have a unique and new center of interest which justifies this cryptocurrency. What made me invest in Bitmark are these new features:- Passport: world class reputation platform
-- API Marking
+- API Markinghttps://fdcanada.ca/bitmark/roadmap.php
 - Marking 2.0
 - DGWv3 with scryptWe should present a roadmap that shows that           Bitmark will deliver its "core" in the near future. On the website, I propose to incorporate a nice roadmap, tutorials for using the API, news, etc. It will just need help to create contents. (texts)
 
