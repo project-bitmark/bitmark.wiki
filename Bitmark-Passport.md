@@ -1,6 +1,8 @@
 # Bitmark Passport
 
-http://www.bitmark.io/wp-content/uploads/2015/10/blockchain_passport-1200x675.png
+
+![Bitmark Passport](http://www.bitmark.io/wp-content/uploads/2015/10/blockchain_passport-1200x675.png "Bitmark Passport")
+
 
 ## Introduction
 
