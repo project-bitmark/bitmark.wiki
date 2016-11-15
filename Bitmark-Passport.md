@@ -22,7 +22,12 @@ openssl can also be used to create a key pair
 
 http://stackoverflow.com/questions/21488845/how-can-i-generate-a-self-signed-certificate-with-subjectaltname-using-openssl
 
+Commands:
+
+openssl pkcs12 -export -out certificate.p12 -inkey private.key -in certificate.pem -certfile certificate.pem
+
 openssl genrsa -out private.key 2048
+
 openssl req -new -x509 -key private.key -sha256 -out certificate.pem -days 36500
 
 ## Identity Providers
