@@ -30,6 +30,8 @@ openssl req -new -x509 -key private.key -sha256 -out certificate.pem -days 36500
 
 openssl pkcs12 -export -out certificate.p12 -inkey private.key -in certificate.pem -certfile certificate.pem
 
+Add to public key to homepage as per webid spec
+
 ## Identity Providers
 
 Currently recommended Identity Providers:
