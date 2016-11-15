@@ -20,6 +20,8 @@ Key pairs are typically based on 2048 bit RSA keys that live inside an X.509 cer
 
 openssl can also be used to create a key pair
 
+http://stackoverflow.com/questions/21488845/how-can-i-generate-a-self-signed-certificate-with-subjectaltname-using-openssl
+
 ## Identity Providers
 
 Currently recommended Identity Providers:
