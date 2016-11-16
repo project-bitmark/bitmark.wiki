@@ -41,6 +41,7 @@ Add to public key to homepage as per webid spec
 * Social network accounts (optional)
 * Public key (recommended)
 * Crypto addresses (optional)
+* QR Code (generated)
 
 ### Ideas
 
