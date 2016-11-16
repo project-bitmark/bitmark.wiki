@@ -34,6 +34,20 @@ openssl pkcs12 -export -out certificate.p12 -inkey private.key -in certificate.p
 
 Add to public key to homepage as per webid spec
 
+## Additional fields
+
+* Name (recommended)
+* email (optional)
+* Social network accounts (optional)
+* Public key (recommended)
+* Crypto addresses (optional)
+
+### Ideas
+
+What we can do is take a hash of the canonical form of certain fields (ie public key) and put it in the block chain.  If the user wants.  This gives a proof of longevity.  The older the ID is a vector for reputation.
+
+Could even do a proof of burn, to protect against sock puppets.
+
 ## Identity Providers
 
 Currently recommended Identity Providers:
