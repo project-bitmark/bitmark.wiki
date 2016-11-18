@@ -14,6 +14,14 @@ These dates are approximate, and may happen much sooner if agreed.
 
 By this date, all features with updates to be landed in main for the release must be named and acked by the ReleaseTeam. Having this freeze gives them a chance to identify any features which should be included and likely to go live.
 
+### Selected features 
+
+(melvincarvalho)
+
+Features to implement:
+* Bitmark Passport
+* Bitmark decentralized storage
+
 ### 15 Dec Alpha 1
 
 Features should be ready for testing
