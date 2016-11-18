@@ -19,8 +19,8 @@ By this date, all features with updates to be landed in main for the release mus
 (melvincarvalho)
 
 Features to implement:
-* Bitmark Passport
-* Bitmark decentralized storage
+* [[Bitmark_Passport]]
+* [[Bitmark decentralized storage]]
 
 ### 15 Dec Alpha 1
 
