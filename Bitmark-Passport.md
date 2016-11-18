@@ -53,3 +53,7 @@ Could even do a proof of burn, to protect against sock puppets.
 
 Currently recommended Identity Providers:
 * https://databox.me/ (MIT) ([source code](https://github.com/solid/node-solid-server))
+* https://github.com/project-bitmark/node-solid-server
+
+## Related Links
+* https://www.linkedin.com/pulse/verifiable-identity-controlled-you-web-scale-kingsley-uyi-idehen
