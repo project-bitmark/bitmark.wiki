@@ -13,6 +13,8 @@ Similar sites
 * https://sia.tech/
 * http://filecoin.io/
 
+Note: most coins have a 'proof of storage' feature, to ensure uptime.  This could be moved off block into a reputation system.
+
 ## Implementatoin
 
 https://github.com/project-bitmark/node-solid-server
