@@ -1,4 +1,4 @@
-## Decentralized Cloud Storage
+## Next Generation Cooperative Storage
 
 Bitmark requires storage and bandwidth in order to display content that can be marked.
 
@@ -18,3 +18,4 @@ Note: most coins have a 'proof of storage' feature, to ensure uptime.  This coul
 ## Implementatoin
 
 https://github.com/project-bitmark/node-solid-server
+
