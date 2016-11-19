@@ -11,6 +11,7 @@ Similar sites
 * https://maidsafe.net/
 * https://storj.io/
 * https://sia.tech/
+* http://filecoin.io/
 
 ## Implementatoin
 
