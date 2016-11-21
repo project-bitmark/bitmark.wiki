@@ -57,3 +57,4 @@ Currently recommended Identity Providers:
 
 ## Related Links
 * https://www.linkedin.com/pulse/verifiable-identity-controlled-you-web-scale-kingsley-uyi-idehen
+* https://github.com/WebOfTrustInfo/rebooting-the-web-of-trust-fall2016/#topics--advance-readings
