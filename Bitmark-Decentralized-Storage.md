@@ -12,6 +12,7 @@ Similar sites
 * https://storj.io/
 * https://sia.tech/
 * http://filecoin.io/
+* https://ipfs.io/
 
 Note: most coins have a 'proof of storage' feature, to ensure uptime.  This could be moved off block into a reputation system.
 
