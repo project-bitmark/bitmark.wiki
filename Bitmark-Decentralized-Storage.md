@@ -19,3 +19,7 @@ Note: most coins have a 'proof of storage' feature, to ensure uptime.  This coul
 
 https://github.com/project-bitmark/node-solid-server
 
+## Related Links
+
+* https://forum.sia.tech/topic/21/sia-vs-storj-vs-maidsafe
+
