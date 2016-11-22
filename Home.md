@@ -97,5 +97,5 @@ Scrypt. A well balanced proof of work algorithm which is widely supported and fo
 
 
 ### Contact & Discussion
-* **Developer Contact**: [Mark Pfennig](mailto:mark@bitmark.co) or on the [#bitmark IRC channel](http://webchat.freenode.net/?channels=bitmark)
+* **Developer Contact**: [Melvin Carvalho|(mailto:melvincarvalho@gmail.com) or on the [#bitmark IRC channel](http://webchat.freenode.net/?channels=bitmark)
 * **Discussion**: check the [Bitmark Discussion Thread](https://bitcointalk.org/index.php?topic=660544.0) or raise an issue on this project in github.
