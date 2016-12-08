@@ -22,9 +22,11 @@ Features to implement:
 * [[Bitmark Passport]]
 * [[Bitmark Decentralized Storage]]
 
-### 15 Dec Alpha 1
+### 15-17 Dec Alpha 1
 
-Features should be ready for testing
+Features should be ready for testing.  Expected is alpha code for testing and bug fixing.  Feature will include a decentralized passport, decentralized storage.  
+
+Having a server online or desktop computer would be useful to help testing.  Instructions will be provided.
 
 ### 19 Jan Alpha 2
 
