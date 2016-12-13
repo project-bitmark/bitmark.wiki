@@ -1,10 +1,10 @@
 # Summary
 
-Testing the Alpha 1 code for release 15-17 December
+Testing the Alpha 1 code for release 15-17 December.  
 
 See [[Roadmap]] for more details
 
-## 15-17 Dec Testing Alpha 1
+## Testing Alpha 1
 
 Features should be ready for testing. Expected is alpha code for testing and bug fixing. Feature will include a decentralized passport, decentralized storage.
 
