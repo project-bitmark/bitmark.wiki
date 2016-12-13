@@ -27,6 +27,8 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 * nodejs
 
+* git
+
 * having your own domain is an advantage
 
 ## Instructions
