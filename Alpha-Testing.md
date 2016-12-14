@@ -37,7 +37,7 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 1. Clone the bitmark storage repo
 
-    https://github.com/project-bitmark/bittmark-storage
+    git clone https://github.com/project-bitmark/bittmark-storage && cd bitmark-storage
 
 2. npm install
 
