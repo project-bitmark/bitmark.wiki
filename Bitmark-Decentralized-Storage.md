@@ -8,7 +8,7 @@ The aim is to create a decentralized disk and bandwidth market using the Solid p
 
 ## Implementation
 
-https://github.com/project-bitmark/node-solid-server
+https://github.com/project-bitmark/bitmark-storage
 
 ## Status
 
