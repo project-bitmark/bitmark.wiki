@@ -30,7 +30,7 @@ Having a server online or desktop computer would be useful to help testing.  Ins
 
 Alpha Testers: please add your name to the [list](https://github.com/project-bitmark/bitmark/wiki/Alpha-Testing#add-your-name-to-alpha-testers-beneath)
 
-### 19 Jan Alpha 2
+### 22 Jan Alpha 2
 
 Major Bugs from alpha 1 testing fixed
 
@@ -38,15 +38,15 @@ Major Bugs from alpha 1 testing fixed
 
 Code is working, testing, minor bug fixes
 
-### 16 March Documentation Freeze
+### 26 March Documentation Freeze
 
 Documentation complete in English
 
-### 6 April Final Freeze, Release Candidate
+### 16 April Final Freeze, Release Candidate
 
 Software ready to use
 
-### 13 April Final Release
+### 23 April Final Release
 
 Final release in cycle
 
