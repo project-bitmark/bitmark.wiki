@@ -1,3 +1,4 @@
+![](http://www.omgubuntu.co.uk/wp-content/uploads/2014/11/ubuntu-release-schedule1-750x384.jpg)
 
 ## Release Schedule Template
 
@@ -21,7 +22,7 @@ Features to implement:
 
 Possible addition feature will be paid storage options to allow users to gain bitmarks for excess storage and bandwidth.
 
-### [15-17 Dec Alpha 1](https://github.com/project-bitmark/bitmark/wiki/Alpha-Testing)
+### [15-18 Dec Alpha 1](https://github.com/project-bitmark/bitmark/wiki/Alpha-Testing)
 
 Features should be ready for testing.  Expected is alpha code for testing and bug fixing.  Feature will include a decentralized passport, decentralized storage.  
 
