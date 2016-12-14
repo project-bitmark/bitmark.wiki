@@ -66,6 +66,10 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 9. (optional) remove SSL warnings using letsencrypt
 
+## Issue tracker
+
+https://github.com/project-bitmark/bitmark-storage/issues
+
 ## Add your name to alpha testers beneath
 
 * melvincarvalho (slack)
