@@ -1,10 +1,7 @@
-## Graphical Roadmap
-
-* https://fdcanada.ca/bitmark/roadmap.php
 
 ## Release Schedule Template
 
-* https://wiki.ubuntu.com/ZestyZapus/DraftReleaseSchedule
+* https://wiki.ubuntu.com/ZestyZapus/ReleaseSchedule
 
 ## Dates of note
 
@@ -36,3 +33,8 @@ Major Bugs from alpha 1 testing fixed
 
 Code is working, testing, minor bug fixes
 
+## Graphical Roadmap
+
+* https://fdcanada.ca/bitmark/roadmap.php
+
+Thanks to fdcanada (slack)!
