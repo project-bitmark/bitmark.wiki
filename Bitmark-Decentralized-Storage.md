@@ -14,9 +14,9 @@ https://github.com/project-bitmark/bitmark-storage
 
 Code is currently at status [Alpha 1](https://github.com/project-bitmark/bitmark/wiki/Alpha-Testing)
 
-## Bug tracker
+## Issue tracker
 
-TBD
+https://waffle.io/project-bitmark/bitmark-storage
 
 ## Similar sites
 
