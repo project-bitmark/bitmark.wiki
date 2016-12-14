@@ -29,13 +29,15 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 * git
 
-* having your own domain is an advantage
+* (optional) having your own domain is an advantage
 
 ## Instructions
 
 ### Core
 
 1. Clone the bitmark storage repo
+
+    https://github.com/project-bitmark/bittmark-storage
 
 2. npm install
 
