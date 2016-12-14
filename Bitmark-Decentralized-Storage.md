@@ -6,7 +6,11 @@ This can either take place in traditional web 2.0 social site, or also with clou
 
 The aim is to create a decentralized disk and bandwidth market using the Solid protocol
 
-Similar sites
+## Implementation
+
+https://github.com/project-bitmark/node-solid-server
+
+## Similar sites
 
 * https://maidsafe.net/
 * https://storj.io/
@@ -16,9 +20,6 @@ Similar sites
 
 Note: most coins have a 'proof of storage' feature, to ensure uptime.  This could be moved off block into a reputation system.
 
-## Implementatoin
-
-https://github.com/project-bitmark/node-solid-server
 
 ## Related Links
 
