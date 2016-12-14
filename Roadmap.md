@@ -19,11 +19,15 @@ Features to implement:
 * [[Bitmark Passport]]
 * [[Bitmark Decentralized Storage]]
 
+Possible addition feature will be paid storage options to allow users to gain bitmarks for excess storage and bandwidth.
+
 ### [15-17 Dec Alpha 1](https://github.com/project-bitmark/bitmark/wiki/Alpha-Testing)
 
 Features should be ready for testing.  Expected is alpha code for testing and bug fixing.  Feature will include a decentralized passport, decentralized storage.  
 
 Having a server online or desktop computer would be useful to help testing.  Instructions will be provided.
+
+Alpha Testers: please add your name to the [list](https://github.com/project-bitmark/bitmark/wiki/Alpha-Testing#add-your-name-to-alpha-testers-beneath)
 
 ### 19 Jan Alpha 2
 
