@@ -45,9 +45,8 @@ Currently aimed at people running their own cloud storage or home storage that a
 
     node bin/solid init 
 
-to generate a config (or use a pre determined config and keys)
-
-Note: this is the hardest step -- visit slack for help
+    to generate a config (or use a pre determined config and keys)
+    Note: this is the hardest step -- visit slack for help
 
 4. install pm2 ( npm install -g pm2 )
 
