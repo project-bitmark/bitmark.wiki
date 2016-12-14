@@ -54,3 +54,8 @@ Currently aimed at people running their own cloud storage or home storage that a
 8. (optional) CNAME a domain to your storage server
 
 9. (optional) remove SSL warnings using letsencrypt
+
+## Add your name to alpha testers beneath
+
+* melvincarvalho (slack)
+* brian (slack)
