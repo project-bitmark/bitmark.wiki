@@ -12,8 +12,8 @@ Having a server online or desktop computer would be useful to help testing. Inst
 
 ## Features
 
-* Bitmark Storage
-* Bitmark Passport
+* [Bitmark Storage](https://github.com/project-bitmark/bitmark/wiki/Bitmark-Decentralized-Storage)
+* [[Bitmark Passport]]
 
 Bitmark storage will include bitmark passport.  Those two elements are part of the feature freeze.
 
