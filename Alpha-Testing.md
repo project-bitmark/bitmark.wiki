@@ -15,7 +15,11 @@ Having a server online or desktop computer would be useful to help testing. Inst
 * Bitmark Storage
 * Bitmark Passport
 
-Bitmark storage will include bitmark passport.  In addition to this feature freeze, there will probably be paid storage integration, but that is not part of the feature freeze.
+Bitmark storage will include bitmark passport.  Those two elements are part of the feature freeze.
+
+In addition to this feature freeze, there will possibly be paid storage integration, depending on how much can be fit in and how much changes upstream, but that is not part of the feature freeze.
+
+There is also the possibility of some basic facebook and google plus integration, depending on progress upstream.  This is also not part of the feature freeze.
 
 ## Audience
 
