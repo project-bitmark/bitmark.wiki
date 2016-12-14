@@ -10,6 +10,14 @@ The aim is to create a decentralized disk and bandwidth market using the Solid p
 
 https://github.com/project-bitmark/node-solid-server
 
+## Status
+
+Code is currently at status [Alpha 1](https://github.com/project-bitmark/bitmark/wiki/Alpha-Testing)
+
+## Bug tracker
+
+TBD
+
 ## Similar sites
 
 * https://maidsafe.net/
