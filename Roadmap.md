@@ -37,6 +37,22 @@ Major Bugs from alpha 1 testing fixed
 
 Code is working, testing, minor bug fixes
 
+### 16 March Documentation Freeze
+
+Documentation complete in English
+
+### 6 April Final Freeze, Release Candidate
+
+Software ready to use
+
+### 13 April Final Release
+
+Final release in cycle
+
+### May 2017
+
+Next development cycle begins with online summit
+
 ## Graphical Roadmap
 
 * https://fdcanada.ca/bitmark/roadmap.php
