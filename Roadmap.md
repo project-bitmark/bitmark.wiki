@@ -1,7 +1,7 @@
 
 ## Release Schedule Template
 
-* https://wiki.ubuntu.com/ZestyZapus/ReleaseSchedule
+Bitmark roadmap and release cycle is copied from the highly successful [Ubuntu Project](https://wiki.ubuntu.com/ZestyZapus/ReleaseSchedule).
 
 ## Dates of note
 
@@ -19,7 +19,7 @@ Features to implement:
 * [[Bitmark Passport]]
 * [[Bitmark Decentralized Storage]]
 
-### 15-17 Dec Alpha 1
+### [15-17 Dec Alpha 1](https://github.com/project-bitmark/bitmark/wiki/Alpha-Testing)
 
 Features should be ready for testing.  Expected is alpha code for testing and bug fixing.  Feature will include a decentralized passport, decentralized storage.  
 
