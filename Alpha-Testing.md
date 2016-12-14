@@ -68,7 +68,7 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 ## Issue tracker
 
-https://github.com/project-bitmark/bitmark-storage/issues
+https://waffle.io/project-bitmark/bitmark-storage
 
 ## Add your name to alpha testers beneath
 
