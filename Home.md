@@ -88,13 +88,13 @@ Scrypt. A well balanced proof of work algorithm which is widely supported and fo
 ## Project
 
 ### Development
+* **Roadmap**: The Ubuntu model is favoured by Project Bitmark, [see Roadmap page for detail](https://github.com/project-bitmark/bitmark/wiki/Roadmap).
 * **First Testnet Release**: A fusion of the latest stable releases of Bitcoin and Litecoin, with some modifications from other coins. The Bitmark Project aims to build a new reference implementation which others can fork to create their own alternative coins, and to serve as a platform for us to move ahead with the project.
 * **First Public Release**: After extensive testnet testing to ensure the blockchain parameters are correct, and that no new bugs have been introduced, we will roll out a first public release of the reference implementation.
 * **Lifecycle**: Following on from the Bitmark RI, work will immediately begin on specifying and coding the new API, this API will remain on the testnet for some time until a few different projects have utilized the API in order to flesh out any bugs. Once deemed safe it will be added to the public beta client versions and then mature to the following major release. Each feature which affects functionality or notably changes user experience will follow this release cycle.
 * **Public Domain**: All code, specifications, and notes will be released in the public domain, using the unlicense or creative commons where applicable. Anybody is free to use anything created in this project for any purpose, including competition.
 * **Team**: Initially there is one core developer, hopefully supported by the community, with others coming on board as the project grows.
 * **Project Target**: To become a [daily use currency](https://github.com/project-bitmark/marking/wiki) that runs parallel to Bitcoin and the alternative currencies, identifying and maturing candidate features before rolling them out to an extensive user base on a quicker timeline. This target will mainly be facilitated by the roll out of [Marking](https://github.com/project-bitmark/marking/wiki).
-
 
 ### Contact & Discussion
 * **Developer Contact**: [Melvin Carvalho] (mailto:melvincarvalho@gmail.com) or on the [#bitmark IRC channel](http://webchat.freenode.net/?channels=bitmark)
