@@ -1,8 +1,11 @@
 # Summary - Testing Alpha 1
 
-Testing the Alpha 1 code for release 15-17 December.  
+Alpha 1 Code has now been released, on or before 15.December 2016.  Two main new features, 'Bitmark Storage' & 'Bitmark Passport' have been developed!
 
-See [[Roadmap]] for more details
+* Activity: Smoke Testing Alpha 1 code 15-18 December 2016.  
+* Activity: Feature Testing Alpha 1 toward Milestone Alpha 2 will take place in the period between 18 December to 21 January.  
+
+See [[Roadmap]] for more detail on Milestone.
 
 ## Testing Alpha 1
 
