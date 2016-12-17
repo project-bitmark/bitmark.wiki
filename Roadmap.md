@@ -1,4 +1,4 @@
-![](http://i.imgur.com/w5jMTfi.jpg)
+![](https://raw.githubusercontent.com/project-bitmark/art-of-bitmark/master/art/bitmark-release-schedule_2016.11_2017.04.jpg)
 
 ## Release Schedule Template
 
