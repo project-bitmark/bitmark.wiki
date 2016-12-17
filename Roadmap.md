@@ -1,4 +1,4 @@
-![](http://www.omgubuntu.co.uk/wp-content/uploads/2014/11/ubuntu-release-schedule1-750x384.jpg)
+![](http://i.imgur.com/w5jMTfi.jpg)
 
 ## Release Schedule Template
 
