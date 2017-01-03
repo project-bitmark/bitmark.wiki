@@ -33,3 +33,7 @@ Note: most coins have a 'proof of storage' feature, to ensure uptime.  This coul
 
 * https://forum.sia.tech/topic/21/sia-vs-storj-vs-maidsafe
 
+## Related Videos
+
+* http://a16z.com/2016/12/16/the-end-of-cloud-computing/
+
