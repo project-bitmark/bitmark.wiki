@@ -57,6 +57,13 @@ Currently aimed at people running their own cloud storage or home storage that a
     to generate a config (or use a pre determined config and keys)
     Note: this is the hardest step -- visit slack for help
 
+Answering the init questions:
+
+>  Path to the folder you want to serve.
+
+This is where you want to host files.  Perhaps use ~/data/
+
+
 4. install pm2 ( npm install -g pm2 )
 
 5. run node bin/solid -v under pm2 start
