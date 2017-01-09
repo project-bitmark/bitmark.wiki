@@ -59,15 +59,19 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 4. install pm2 ( npm install -g pm2 )
 
-5. run node bin/solid -v under pm2 start
+5. run 
+
+    `node bin/solid -v start`
 
 ### Optional
 
-6. (optional) forward a port to the outside world if not already
+7. use pm2 to ensure the process 
 
-7. (optional) if running on your home pc add a dyndns service like noip.com.
+8. (optional) forward a port to the outside world if not already
 
-8. (optional) CNAME a domain to your storage server
+9. (optional) if running on your home pc add a dyndns service like noip.com.
+
+10. (optional) CNAME a domain to your storage server
 
 9. (optional) remove SSL warnings using letsencrypt
 
