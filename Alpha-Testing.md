@@ -63,9 +63,9 @@ Currently aimed at people running their own cloud storage or home storage that a
 
     `node bin/solid -v start`
 
-### Optional
+(Optional)
 
-7. use pm2 to ensure the process 
+7. use pm2 to ensure the process restarts automatically
 
 8. (optional) forward a port to the outside world if not already
 
