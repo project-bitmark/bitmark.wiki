@@ -55,14 +55,7 @@ Currently aimed at people running their own cloud storage or home storage that a
     `node bin/solid init`
 
     to generate a config (or use a pre determined config and keys)
-    Note: this is the hardest step -- visit slack for help
-
-Answering the init questions:
-
->  Path to the folder you want to serve.
-
-This is where you want to host files.  Perhaps use ~/data/
-
+    Note: this is the hardest step -- visit slack for help -- see also answering the init questions below
 
 4. install pm2 ( npm install -g pm2 )
 
@@ -77,6 +70,13 @@ This is where you want to host files.  Perhaps use ~/data/
 8. (optional) CNAME a domain to your storage server
 
 9. (optional) remove SSL warnings using letsencrypt
+
+## Answering the init questions:
+
+>  Path to the folder you want to serve.
+
+This is where you want to host files.  Perhaps use ~/data/
+
 
 ## Issue tracker
 
