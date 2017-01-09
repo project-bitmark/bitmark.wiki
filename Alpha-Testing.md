@@ -73,6 +73,8 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 ## Answering the init questions:
 
+It is possible to use the defaults for most questions.  Some notes:
+
 >  Path to the folder you want to serve.
 
 This is where you want to host files.  Perhaps use ~/data/
