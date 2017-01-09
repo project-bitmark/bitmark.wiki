@@ -32,7 +32,7 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 * A server with some disk space is required to run bitmark storage. 
 
-* nodejs
+* nodejs -- *Version 6 or higher*
 
 * git
 
