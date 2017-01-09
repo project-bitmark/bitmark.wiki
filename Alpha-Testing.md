@@ -44,7 +44,7 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 1. Clone the bitmark storage repo
 
-    git clone https://github.com/project-bitmark/bitmark-storage && cd bitmark-storage
+    `git clone https://github.com/project-bitmark/bitmark-storage && cd bitmark-storage`
 
 2. run
 
