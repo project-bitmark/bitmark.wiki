@@ -92,3 +92,4 @@ https://waffle.io/project-bitmark/bitmark-storage
 
 * melvincarvalho (slack)
 * brian (slack)
+* maxlele (slack)
