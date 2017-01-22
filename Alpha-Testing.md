@@ -1,4 +1,4 @@
-# Summary - Testing Alpha 1
+# Summary - Alpha Testing
 
 Alpha 1 Code has now been released, on or before 15.December 2016.  Two main new features, 'Bitmark Storage' & 'Bitmark Passport' have been developed!
 
@@ -13,6 +13,9 @@ Features should be ready for testing. Expected is alpha code for testing and bug
 
 Having a server online or desktop computer would be useful to help testing. Instructions will be provided.
 
+## Testing Alpha 2
+
+Update: Alpha 1 of bitmark storage has been tested.  Thanks to those that have tried it.  I believe it's working for me and at least one other person.  Also we have completed the goal of fixing all major bugs.  Now we will move to Alpha 2.  One thing that emerged was that having an older version of node could cause an error message in the installation process, so I'm going to raise this as an issue upstream to aid with installation.  Second thing is that to use bitmark storage you need a bitmark passport.  There's a few routes to getting a bitmark passport -- either host your own, or use a provider -- this could be documented better.  So, moving to alpha 2, will concentrate on minor bug fixes and feature additions (as time allows) of bitmark storage, and testing the integration of those two.  Aim is to move now from Alpha 2 to Beta 1 which will be a freeze release, with features finalized.  
 ## Features
 
 * [Bitmark Storage](https://github.com/project-bitmark/bitmark/wiki/Bitmark-Decentralized-Storage)
