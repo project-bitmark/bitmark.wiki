@@ -83,7 +83,7 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 9. (optional) remove SSL warnings using letsencrypt
 
-## Answering the init questions:
+#### Answering the init questions:
 
 It is possible to use the defaults for most questions.  Some notes:
 
