@@ -41,9 +41,9 @@ Currently aimed at people running their own cloud storage or home storage that a
 
 * (optional) having your own domain is an advantage
 
-## Instructions
+## Instructions 
 
-### Core
+### Instructions to run bitmark storage
 
 1. Clone the bitmark storage repo
 
@@ -89,7 +89,7 @@ It is possible to use the defaults for most questions.  Some notes:
 
 This is where you want to host files.  Perhaps use ~/data/
 
-### Generating keys
+#### Generating keys
 
 There are two ways.  1 is locally
 
@@ -97,6 +97,18 @@ There are two ways.  1 is locally
     `openssl req -new -x509 -nodes -sha256 -days 3650 -key ./privkey.pem -subj '/CN=*.localhost' > ./fullchain.pem`
 
 The second way is to use [letsencrypt](https://letsencrypt.org/)
+
+### Instructions to run bitmark passport
+
+#### Using an existing provider
+
+There is currently one recommended provider for testing run at MIT
+
+https://databox.me/
+
+#### Hostint your own decentralized bitmark passport
+
+See channel #testing on slack for more info
 
 ## Issue tracker
 
