@@ -13,11 +13,15 @@ Care has been taken to track the total coin emission (moneysupply) in order to r
 Instead of only using SCrypt, (which is the main reason some syndicate of miners is orphaning other miner's blocks) Bitmark will use the technique (originally pioneered by MyriadCoin) of using several proof-of-work algorithms instead of just one.
 These two will definitely be selected as 2 of the 5 POW algorithms: 
 a. SCrypt:	the original algorithm securing the Bitmark chain.
+
 b. sha256d: the algorithm employed by Bitcoin, which is naturally supported by a wide range of ASIC hardware
 In addition, these are under consideration:
 1. Argon2: presently, a CPU-friendly algo, as ASIC’s have not been developed for it (yet)
+
 2. Kekkak: Winner of the SHA-3 competition
+
 3. Groestl: One of the top 5 SHA-3 contenders
+
 4. Lyra2REv2: Used by Vertcoin
 
 Each algorithm's difficulty is only affected by its own hash rate, and each POW algo is calibrated to contribute 1/5 of the blocks to the chain (on average), so that the combined block time of the chain is the original 2 minutes.
