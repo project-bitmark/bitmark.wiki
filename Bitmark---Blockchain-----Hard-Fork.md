@@ -1,5 +1,8 @@
 **# Bitmark Fork**
 
+Motivation - Reasons that make a hard fork neccessary and desirable.
+
+The current difficulty adjustment algorithm employed by Bitmark has proven to be too slow to adapt to changing hash rate circumstance. At present, difficulty is adjusten only every 720 blocks. While this should be roughly once a day, the reality is that because total hashrate has varied from peaks of over 200 GigaHash/second (200*10^9 GH/s) to lows of perhaps 100 MegaHash/second (100*10^6 MH/s) sometimes the chain has stalled and only produced a block every few days. This is unacceptable of course to anyone who wishes to have their transaction processed quickly.  The solution employed succesfully to regulate difficulty is to employ algorithms which adjust with every new block produced, and are thus much more responsive to changing hashrate. The problem that this gives rise to is that coin emission is then very high in relation to the real demand for the coin. Proceeding on the assumption that hashrate is intimately related to demand for the coin, it is therefore reasonable to map hashrate to demand for the coin, and so satisfy the ture demand for the coin, but not flood the market with coins that the market cannot absorb at a stable price. 
 ## 1. Difficulty adjustment: Dark Gravity Wave, v3 (DGWv3)
 Much more flexible response to varying hash rate. Rapid adaptation of difficulty factor to match the network hash rate.
 
