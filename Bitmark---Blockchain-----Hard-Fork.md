@@ -11,7 +11,7 @@ Much more flexible response to varying hash rate. Rapid adaptation of difficulty
 
 ## 2. Block Reward algorithm: Coin Emission linked to Hashrate
 The main idea is that while transactions need to be processed promptly (as advertised with an average 2 minute blocktime), we don't want to generate more coins than the demand (as observed by the hashrate on the network) calls for.  If hashrate is relatively low, then subsidy coin generation should be relatively low as well.
-We’ve settled on going from 1 coin to the epoch’s maximum coins by mapping the maximum reward (arbitrarily) to a 10GH/s hash rate, the Threshold_Grant_Max.
+We’ve settled on going from 1 coin to the epoch’s maximum coins by mapping the maximum reward (arbitrarily) to a 160 GH/s hash rate, the Threshold_Grant_Max.
 So the block subsidy can range from 5% to 100% of the epoch’s max value, depending on the observed hash rate on the network. Any hash rate from a few Kh/s on up to 500 MH/s will get a 1 BTM reward. When hash rate goes above 500 MH/s, the reward will start climbing, and reach the maximum if it gets to 10 GH/s or above. 
 Care has been taken to track the total coin emission (moneysupply) in order to respect the total emission limits and transition throught the epochs as the moneysupply grows.
 
