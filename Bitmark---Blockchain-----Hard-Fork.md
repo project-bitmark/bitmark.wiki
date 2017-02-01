@@ -34,3 +34,9 @@ In addition, these are under consideration:
 4. Lyra2REv2: Used by Vertcoin
 
 Each algorithm's difficulty is only affected by its own hash rate, and each POW algo is calibrated to contribute 1/5 of the blocks to the chain (on average), so that the combined block time of the chain is the original 2 minutes.
+
+## Comments
+
+(melvincarvalho)
+
+My general thoughts are: Firstly, a hard fork is a big risk to any coin (see ethereum).  So should only be done if there very big support (almost unanimous) behind it, particularly from miners, who we'd love to hear more from.  Secondly, we certainly have observed very inconsistent block rates and orphans (more data on this would be welcome!).  So changing how the difficulty rebases in line with other Scrypt coins have successfully used is a good argument.  I'm less keen (tho open to ideas) on changing from Scrypt because that was a specific choice by the original dev / community based on existing infrastructure.  Finally, I'd like to note that if marking gets to its target of 1 million+ users then it could well overtake LTC and be the top coin in scrypt, at which point mining problems go away ...
