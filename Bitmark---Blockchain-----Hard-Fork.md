@@ -37,6 +37,18 @@ Each algorithm's difficulty is only affected by its own hash rate, and each POW 
 
 ## Comments
 
-(melvincarvalho)
+### 1 (melvincarvalho)
 
 My general thoughts are: Firstly, a hard fork is a big risk to any coin (see ethereum).  So should only be done if there very big support (almost unanimous) behind it, particularly from miners, who we'd love to hear more from.  Secondly, we certainly have observed very inconsistent block rates and orphans (more data on this would be welcome!).  So changing how the difficulty rebases in line with other Scrypt coins have successfully used is a good argument.  I'm less keen (tho open to ideas) on changing from Scrypt because that was a specific choice by the original dev / community based on existing infrastructure.  Finally, I'd like to note that if marking gets to its target of 1 million+ users then it could well overtake LTC and be the top coin in scrypt, at which point mining problems go away ...
+
+### 2 (melvincarvalho)
+
+Right now, the mpow is an interesting idea but stretching our resources to the extent, that there is a real risk that the coin will become broken.  This is a complex change and even the slightest bug would be terminal for bitmark, and we dont have a team that has experience fire fighting such bugs.  So Im conservative right now, but open to persuasion.  
+
+There needs to be near unanimous support for a hard fork, based on either
+
+1) we are forced to for example, if poloniex will delist us, or some mining attack happens otherwise OR
+
+2) its very clear that the community and the miners, are unanimously on board, there is a roll out plan, thorough testing ensures it to be bug free.   
+
+Sorry to set a high bar for this, but I feel that's part of my role to protect everyone in the community that has invested in BTC, in a conservative way.  I cant go to a user that put faith in us and say, 'hey we tried to make things better but made a mistake  ... and now you lost everything'. 
