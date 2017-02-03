@@ -1,0 +1,8 @@
+@dbkeys (slack)
+
+The bottom line is that all blocks I've mined recently are 'orphaned', ie, end up in a branch that is abandoned as not the 'main' branch.  In short, it's a waste of time / equipment / electricity to mine Bitmark at the moment, because this "selfish" mining syndicate (whoever they are) are in control of enough hash power to overpower all the other miners. I tried buying hashpower from nicehash.com, and even with 60 GH/s all my blocks were orphaned. 
+
+If the selfish miners don't adopt the new code, well, then they would be mining their own fork. Kind of what happened to Ethereum. Now there is "new" Ethereum [ETH] and "Classic" Ethereum [ETC].  But, it depends on the exchanges and other people whether the original fork like that is viable at all.
+Polo opted to support both forks of ethereum, legitimizing both forks.  If Poloniex supports the new fork for Bitmark, and not the old chain, I don't think mining the old bitmark (when there is a new fork which makes it viable for honest miners again) would work for the rogues. They would probably move on to victimize other coins, or switch to the new fork. The support of the exchanges is certainly key,  if Polo backs up the new fork, it think that is definitive. 
+
+and the cryptography makes it so the selfish miners can't do double spends of anybody elses coins (they don't have those private keys), and certainly have not been double spending their own mining, as far as I know
