@@ -21,7 +21,7 @@ Ideally there should be evidence of testing.  For example a test suite.  Testing
 
 ## 5. There should be a roll out plan
 
-All major stake holders should be identified and contacted.  e.g. miners, exchanges, block explorer.  There should be a rough timeline and ideally contingency planning.
+All major stake holders should be identified and contacted.  e.g. miners, exchanges, block explorer.  There should be a rough proposed timeline and ideally contingency planning.
 
 # Conclusion
 
