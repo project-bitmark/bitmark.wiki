@@ -34,7 +34,7 @@ Alpha Testers: please add your name to the [list](https://github.com/project-bit
 
 Major Bugs from alpha 1 testing fixed
 
-### 23 Feb Beta 1 freeze
+### 26 Feb Beta 1 freeze
 
 Code is working, testing, minor bug fixes
 
