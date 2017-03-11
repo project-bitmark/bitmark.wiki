@@ -20,7 +20,7 @@ A more pragmatic Web 3.0: Linked Blockchain Data
 
 ### Abstract
 
-—Linked  Data  is  proclaimed  as  the  Semantic  Web done  right.  The  Semantic  Web  is  an  incomplete  dream  so  far, but  a  homogeneous  revolutionary  platform  as  a  network  of Blockhains  could  be  the  solution  to  this  not  optimal  reality.  This  research  paper  introduces  some  initial  hints  about  how
+Linked  Data  is  proclaimed  as  the  Semantic  Web done  right.  The  Semantic  Web  is  an  incomplete  dream  so  far, but  a  homogeneous  revolutionary  platform  as  a  network  of Blockhains  could  be  the  solution  to  this  not  optimal  reality.  This  research  paper  introduces  some  initial  hints  about  how
 a  futuristic  Internet  that  may  be  composed  and  powered  by Blockchains  networks  would  be  constructed  and  designed  to interconnect  data  and  meaning,  therefore  allow  reasoning.  An industrial  application  where  Blockchain  and  Linked  Data  fits perfect as a Supply Chain management system is also researched
 
 https://semanticblocks.files.wordpress.com/2017/03/linked_blockchain_paper.pdf
