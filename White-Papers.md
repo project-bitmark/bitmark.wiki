@@ -5,6 +5,7 @@ The following is a collection of white papers and standards that will be used to
 Benefits include:
 
 - [x] Decentralized Identity 
+- [ ] Ricardian Contracts
 - [ ] Web Based Smart Contracts
 - [ ] Scaling to trillions of devices
 - [ ] REST APIs
@@ -12,6 +13,17 @@ Benefits include:
 - [ ] Decentralized Reputation and web of trust
 - [ ] Browser integration
 - [ ] Linking to other web based eco systems (e.g. chat, social networks, media) via the Semantic Web
+
+## A more pragmatic Web 3.0: Linked Blockchain Data
+
+A more pragmatic Web 3.0: Linked Blockchain Data
+
+### Abstract
+
+—Linked  Data  is  proclaimed  as  the  Semantic  Web done  right.  The  Semantic  Web  is  an  incomplete  dream  so  far, but  a  homogeneous  revolutionary  platform  as  a  network  of Blockhains  could  be  the  solution  to  this  not  optimal  reality.  This  research  paper  introduces  some  initial  hints  about  how
+a  futuristic  Internet  that  may  be  composed  and  powered  by Blockchains  networks  would  be  constructed  and  designed  to interconnect  data  and  meaning,  therefore  allow  reasoning.  An industrial  application  where  Blockchain  and  Linked  Data  fits perfect as a Supply Chain management system is also researched
+
+https://semanticblocks.files.wordpress.com/2017/03/linked_blockchain_paper.pdf
 
 ## Webscale, Fit for Purpose Blockchains
 
