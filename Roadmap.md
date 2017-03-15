@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/project-bitmark/art-of-bitmark/a0d0665e2f4ea808ddb2184bee73add2b5b16d3a/bitmark-release-schedule_2016.11_2017.04.jpg)
+![](https://github.com/project-bitmark/art-of-bitmark/blob/master/art/201702_ReleaseSchedule_bits_check.png?raw=true)
 
 ## Release Schedule Template
 
