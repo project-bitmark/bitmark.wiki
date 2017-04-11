@@ -38,9 +38,9 @@ Major Bugs from alpha 1 testing fixed
 
 Code is working, testing, minor bug fixes
 
-### 26 March Documentation Freeze
+### [26 March Documentation Freeze](https://project-bitmark.gitbooks.io/bitmark-storage/content/)
 
-Documentation complete in English
+[Documentation](https://project-bitmark.gitbooks.io/bitmark-storage/content/) complete in English
 
 ### 16 April Final Freeze, Release Candidate
 
