@@ -42,7 +42,7 @@ Code is working, testing, minor bug fixes
 
 [Documentation](https://project-bitmark.gitbooks.io/bitmark-storage/content/) complete in English
 
-### 16 April Final Freeze, Release Candidate
+### [16 April Final Freeze, Release Candidate](https://github.com/project-bitmark/bitmark-storage/releases/tag/RC1)
 
 Software ready to use
 
