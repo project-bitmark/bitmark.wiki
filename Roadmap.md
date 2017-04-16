@@ -46,16 +46,11 @@ Code is working, testing, minor bug fixes
 
 Software ready to use
 
-### 23 April Final Release
+### 23 April Final 17.04 Release
 
 Final release in cycle
 
-### May 2017
+### May/June 2017
 
 Next development cycle begins with online summit
 
-## Graphical Roadmap
-
-* https://fdcanada.ca/bitmark/roadmap.php
-
-Thanks to fdcanada (slack)!
