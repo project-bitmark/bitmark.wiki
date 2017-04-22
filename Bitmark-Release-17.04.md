@@ -18,8 +18,14 @@ Bitmark storage includes bitmark passport which is based on the WebID protocol. 
 
 # Documenatation
 
+Instructions for downloading and installing bitmark storage in english are beneath
+
 https://project-bitmark.gitbooks.io/bitmark-storage/content/
 
 # The future of bitmark
 
 The next 6 month cycle will now start.  It will be interesting to see the new SUPERnet implementation of bitmark.  We will have an online summit and decide next work items.  These will look at exchange, the mining eco system, grounding reputation on the block chain via chainpoint, possibly including segwit, a desktop bitmark app (already started), rolling out bitmark to new communities, off block api via webcredits and a marking chatbot (klaranet) that can be deployed to slack, irc and other chat rooms.
+
+# Links
+
+https://github.com/project-bitmark/bitmark-storage/releases/tag/17.04
