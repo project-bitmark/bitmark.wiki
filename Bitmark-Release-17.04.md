@@ -4,7 +4,7 @@ The bitmark developers are proud to announce our latest release 17.04. For the f
 
 # What is Released
 
-Over the passed few years bitmark has been a project that has generated many ideas, but has lacked a stable roadmap and release cycle, and documentation.  Based on feedback, we decided to release code based on a 6 months cadence based on volunteer contributions.  This cycle was intentionally a smallish release focusing on achievable deliverables.  17.04 marks the release of two items, bitmark storage and bitmark passport.
+Over the passed few years bitmark has been a project that has generated many ideas, but has lacked a stable roadmap and release cycle, and documentation.  Based on feedback, we decided to release code based on a 6 months cadence in line with volunteer contributions.  This cycle was intentionally a smallish release focusing on achievable deliverables.  17.04 marks the release of two items, bitmark storage and bitmark passport.
 
 The system can be installed on any web server or even a home laptop.  
 
