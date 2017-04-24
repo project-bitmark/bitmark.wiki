@@ -20,7 +20,7 @@ Hashrate swings (which have been observed to go from a few MH/s to over 100 GH/s
 There have been reports on [BitcoinTalk.org](https://bitcointalk.org/index.php?topic=660544.msg18636902#msg18636902) of double-spends related to forked chains. These excessively long chain forks and the abuses they enable are most likely behind the suspension of Bitmark deposits and withdrawals both on [Nova](https://novaexchange.com/market/BTC_BTM/) and the [Poloniex](https://poloniex.com/exchange#btc_btm) cryptocurrency exchanges.  
 
 ### 4) Marking facilities.
-_Making Bitmark the premiere choice for marking applications._
+_Making Bitmark the premiere choice for marking applications._ 
   It has often been asked what distinguishes Bitmark from other blockchain technologies, what advantage it has in regards to the many use cases of marking and related digital notarization applications.
 
 ---
