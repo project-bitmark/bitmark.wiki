@@ -21,7 +21,7 @@ There have been reports on [BitcoinTalk.org](https://bitcointalk.org/index.php?t
 
 ## 2. The solution proposed should be documented
 
-Again this should be widely understood.  There should also be a section explaining the risks.
+_Again this should be widely understood.  There should also be a section explaining the risks._  
 
 The solutions:  
 ### 1) Responsive Difficulty Adjustment  
