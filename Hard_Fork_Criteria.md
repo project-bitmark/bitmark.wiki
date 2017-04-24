@@ -11,7 +11,10 @@ Hashrate swing (which have been observed to go from a few MH/s to over 100 GH/s)
 ### 2) Coin Emission exceeding Demand.  
  When a healthy blockchain generates more coins than the market's ability to absorb these coins, the price per coin (whether in dollars, bitcoins or another alt-coin) will naturally go down. This is not desirable for stakeholders and supporters of the coin.  While the continuous difficulty adjustment algorithms fix the problem of transactions not being processed expedientely, they bring an unwanted side effect: too many coins being generated.  
 
-### 3) ≥ 51% Hashrate Attacks.   Excessive number of Orphaned Blocks, Blockchain Anomalies and Suspension of Withdrawals and Deposits on Cryptocurrency Exchanges.  
+### 3) ≥ 51% Hashrate Attacks.
+* Excessive number of Orphaned Blocks
+* Blockchain Anomalies
+* Suspension of Withdrawals and Deposits on Cryptocurrency Exchanges.  
 
  Many longtime miners have abandoned mining Bitmark (BTM) because a certain mining syndicate, commanding enough SCrypt hashpower, has been able to privately build on the Bitmark blockchain, and strategically and "selfishly" publish to the rest of the Bitmark network 'their' chain, which is neccesarily longer than any competing chain, only when it suits them, thus orphaning and wasting all the work of all the other other miners. This problem has to do with the 720 [block maturity](https://bitcoin.stackexchange.com/questions/23957/transaction-maturity-vs-block-maturity) requirement for generated coins to be used. Miners have to wait 720 blocks before they can spend the coins in a block they have mined. This 'selfish' syndicate is able to act this way because it must have an overwhelming computational advantage in SCrypt hash power. The kind of manipulation which the bitmark chain has experienced lately is in fact a type of 51% attack.  
 There have been reports on [BitcoinTalk.org](https://bitcointalk.org/index.php?topic=660544.msg18636902#msg18636902) of double-spends related to forked chains. These excessively long chain forks and the abuses they enable are most likely behind the suspension of Bitmark deposits and withdrawals both on [Nova](https://novaexchange.com/market/BTC_BTM/) and the [Poloniex](https://poloniex.com/exchange#btc_btm) cryptocurrency exchanges. 
