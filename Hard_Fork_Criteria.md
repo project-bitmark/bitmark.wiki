@@ -23,7 +23,7 @@ There have been reports on [BitcoinTalk.org](https://bitcointalk.org/index.php?t
 _Making Bitmark the premiere choice for marking applications._  
 
   It has often been asked what distinguishes Bitmark from other blockchain technologies, what advantage it has in regards to the many use cases of marking and related digital notarization applications.
-
+---
 ## 2. The solution proposed should be documented
 
 _Again this should be widely understood.  There should also be a section explaining the risks._  
@@ -41,6 +41,8 @@ Now, the need to process transactions quickly does not mean that too many coins 
 
 ### 3) Multiple Proof-of-Work Algorithms: (mPOW)
    The single thing which allows a particular group to selfishly orphan blocks is overwhelming computational advantage in bitmark's particular Proof-of-Work algorithm, SCrypt. By adopting additional Proof-of-Work algorithms, or a single composite (composed of several sequential PoW algos) algorithm [such as X11, X17 or Lyra2REv2] the 51% exploiters are denied the ability to abuse their computational advantage.  Further, by implementing new PoW algorithms which have not been implemented in hardware ASIC's, such as [Argon2](https://en.wikipedia.org/wiki/Argon2) the mining field is leveled and extended to miners with popular and common GPU or CPU equipment. In our case, we propose to add 4 additional Proof-of-Work algorithms which may contribute and add blocks to the Bitmark blockchain. One additional single PoW algo is the well-established SHA256D algorithm employed by Bitcoin. The reason to add this algo is to broaden Bitmark's appeal to the huge installed base of miners which have SHA256D specific hardware. Another single PoW algo is the cutting-edge Argon2 algorithm, chosen because it is a winner in the 2015 [Password Hashing Competition](https://en.wikipedia.org/wiki/Password_Hashing_Competition) and because as of yet, there are no known ASIC implementations of it. One composite PoW algo chosen is Lyra2REv2, used by [Vertcoin](https://en.wikipedia.org/wiki/Vertcoin). [Vertcoin](https://vertcoin.org) has a demonstrated track record and commitment to de-centralized mining. We choose to bank on this proven and succesful algorithm. Last, another composite PoW algo, X17, extends the idea pioneered by [Dash](https://en.wikipedia.org/wiki/Dash_(cryptocurrency)), which itself uses the X11 composite chained PoW algorithm, by adding an additional 6 components to X11
+
+### 4)  Anchoring data trees on on transactions on the bitmark block chain using [chainpoint](https://github.com/aantonop/chainpoint) inexpensively provides irrefutable proof that the anchored data existed at that point in time. The actual data must be maintained by the interested parties, but hash functions provide the proof, embedded in a timely manner on the block chain, that the digital data existed as presented at that time.
 
 ## 3. There should be unanimous consent
 
