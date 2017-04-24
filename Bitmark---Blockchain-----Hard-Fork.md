@@ -9,11 +9,11 @@ The solution successfully adopted my most coins, is to regulate difficulty with 
 ## 1. Difficulty adjustment: Dark Gravity Wave, v3 (DGWv3)
 Much more flexible response to varying hash rate. Rapid adaptation of difficulty factor to match the network hash rate.
 
-## 2. Block Reward algorithm: Coin Emission linked to Hashrate
-The main idea is that while transactions need to be processed promptly (as advertised with an average 2 minute blocktime), we don't want to generate more coins than the demand (as observed by the hashrate on the network) calls for.  If hashrate is relatively low, then subsidy coin generation should be relatively low as well.
-We’ve settled on going from 1 coin to the epoch’s maximum coins by mapping the maximum reward (arbitrarily) to a 160 GH/s hash rate, the Threshold_Grant_Max.
-So the block subsidy can range from 5% to 100% of the epoch’s max value, depending on the observed hash rate on the network. Any hash rate from a few Kh/s on up to 500 MH/s will get a 1 BTM reward. When hash rate goes above 500 MH/s, the reward will start climbing, and reach the maximum if it gets to 10 GH/s or above. 
-Care has been taken to track the total coin emission (moneysupply) in order to respect the total emission limits and transition throught the epochs as the moneysupply grows.
+## 2. Block Reward Algorithm: Coin Emission Modulation (CEM) - Rate of Money Supply growth linked to Hashrate
+The main idea is that while transactions need to be processed promptly (as advertised, with an average 2 minute blocktime), we don't want to generate more coins than the demand (which we equate to the hashrate on the network) calls for.  If hashrate is relatively low, then we assume demand is relatively low and subsidy coin generation should be relatively low as well.
+We’ve settled on going from 1 coin to the epoch’s maximum coins by mapping the maximum reward to either a] Setting the Threshold_Grant_Max equal to the highest hash rate observed over the previous year or b] an arbitrarily chosen rate such as 160 GH/s as the Threshold_Grant_Max.
+The block subsidy can range from 5% to 100% of the epoch’s max value, depending on the observed hash rate on the network. Any hash rate from a few Kh/s on up to 500 MH/s will get a 1 BTM reward. When hash rate goes above 500 MH/s, the reward will start climbing, and reach the maximum if it gets to the Threshold_Grant_Max or higher. 
+Care has been taken to track the total coin emission (money supply) in order to respect the total emission limits and transition throught the epochs as the moneysupply grows.
 
 ## 3. multiple Proof-of-Work Algorithms (mPOW)
 Instead of only using SCrypt, (which is the main reason some syndicate of miners is orphaning other miner's blocks) Bitmark will use the technique (originally pioneered by MyriadCoin) of using several proof-of-work algorithms instead of just one.
