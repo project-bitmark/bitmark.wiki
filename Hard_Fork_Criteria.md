@@ -4,8 +4,7 @@ The bar for a hard fork in crypto currency is extremely high.  The reason being 
 
 
 ## 1. The problem(s) addressed should be documented 
-
-This should be ideally understandable to a wide audience.  
+_This should be ideally understandable to a wide audience. _ 
 The problems:  
 ### 1) Hashrate Swings.  
 Hashrate swing (which have been observed to go from a few MH/s to over 100 GH/s) result in a difficulty factor either much too high (which results in no blocks being found and thus no transactions processed, sometimes for as long as devera days !) or too low (blocks being found much too often, within seconds of each other).   This is the direct result of a difficulty adjustemnt algorithm which only takes action every 720 found blocks. This is much too unresponsive. Users of the coin have a reasonable exptectation that their transactions will be processed and validated quickly. The advertised inter-block time for bitmark is 2 minutes.  
@@ -19,13 +18,13 @@ Hashrate swing (which have been observed to go from a few MH/s to over 100 GH/s)
 Again this should be widely understood.  There should also be a section explaining the risks.
 
 The solutions:  
-###1) Responsive Difficulty Adjustment  
+### 1) Responsive Difficulty Adjustment  
  Difficulty adjustment algorithms which re-set difficult upon each new block were pioneered by Megacoin (Kimoto's Gravity Well), perfected by Dash (Dark Gravity Wave v3) and are now well established and standard in the alt-coin space. Bitcoin itself has not adopted any of these continuously difficulty-adjusting algorithms simply because bitcoin has never suffered from the wild network hashrate swings that alt-coins experience. In general terms, the hashrate on the bitcoin network has only every grown and increased.  
 
-###2) Demand Sensitive Coin Emission Modulation  
+### 2) Demand Sensitive Coin Emission Modulation  
   By keeping track of the highest hash rate experienced recently (we choose 1 year as a look-back time frame) and equating this high hashrate with a demand level for the coin which warrants high levels of coin generation, we hope to let coin generation match demand, and so maintain market value for the coin. Most coins, including bitmark, were launched with a schedule of coin generation which reduces the block reward at certain pre-set fixed number of blocks. These schedules define epochs where block rewards are at certain amounts. This rewards the first miners and early adopters with larger block rewards.  (Bitmark uses a qurtering system, so, for bitmark, the first few block reward epochs are the 20 BTM, 15 BTM, 10 BTM, 7.5 BTM and 5 BTM epochs - Bitmark is currently in the first, or 20 BTM epoch; for bitcoin which uses a halving system, the epochs are 50 BTC, 25 BTC, 12.5 BTC, 6.25 BTC and 3.125 BTC - Bitcoin is currently in the 12.5 BTC epoch) We maintain this basic epoch emission scheme, but refine it further, by allowing the current hashrate to affect coin generation, (not just the reaching of a block heigh milestone) and so potentially reducing block reward if the current hashrate is lower than the highest hash rate experienced recently. Block rewards are proportionately set for 1 day periods by comparing the current hashrate [] to the highest hashrate observed within one prior year.  We thus decouple coin emission from timely and expedient transaction processing. Now, the need to process transactions quickly does not mean that too many coins will be generated, because coin generation is informed and guided by demand, as expressed by hashrate. Care is taken to track total coins emitted (the money supply) because the original epoch reductions will be reached as a function of coins emitted, and not simply as a function fixed block height milestones.   
 
-###3) Multiple Proof-of-Work Algorithms
+### 3) Multiple Proof-of-Work Algorithms
    The single thing which allows a particular group to selfishly orphan blocks is overwhelming computational advantage in bitmark's particular Proof-of-Work algorithm, SCrypt. By adopting additional Proof-of-Work algorithms, or a single composite (composed of several sequential PoW algos) algorithm [such as X11, X17 or Lyra2REv2] the 51% exploiters are denied the ability to abuse their computational advantage.  Further, by implementing new PoW algorithms which have not been implemented in hardware ASIC's, such as Argon2 [https://en.wikipedia.org/wiki/Argon2] the mining field is leveled and extended to miners with popular and common GPU or CPU equipment.
 
 ## 3. There should be unanimous consent
