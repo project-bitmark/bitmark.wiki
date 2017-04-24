@@ -47,13 +47,21 @@ Now, the need to process transactions quickly does not mean that too many coins 
 ### 4)  Blockchain Anchored Data.  
 Anchoring data trees on on transactions on the bitmark block chain using the [chainpoint](https://github.com/aantonop/chainpoint) technology inexpensively provides irrefutable proof that the anchored data existed at that point in time. The actual data must be maintained by the interested parties, but hash functions provide the means to easily prove that the digital data existed as presented at that time.  
 
+---
+
 ## 3. There should be unanimous consent
 
 All concerns should be heard.  This could happen on slack.
 
+---
+
+
 ## 4. There should be a test plan
 
-Ideally there should be evidence of testing.  For example a test suite.  Testing in the testnet.  Code review.  
+Ideally there should be evidence of testing.  For example a test suite.  Testing in the testnet.  Code review. 
+
+---
+ 
 
 ## 5. There should be a roll out plan
 
