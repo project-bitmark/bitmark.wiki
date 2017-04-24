@@ -9,7 +9,7 @@ The problems:
 ### 1) Hashrate Swings.  
 Hashrate swings (which have been observed to go from a few MH/s to over 100 GH/s) result in a difficulty factor either much too high (which results in no blocks being found and thus no transactions processed, sometimes for as long as several days !) or too low (blocks being too quickly, within seconds of each other).   This is the direct result of a difficulty adjustment algorithm which only takes action every 720 found blocks. This is much too unresponsive. Users of the coin have a reasonable exptectation that their transactions will be processed and validated quickly. The advertised inter-block time for bitmark is 2 minutes.  
 ### 2) Coin Emission exceeding Demand.  
- When a healthy blockchain generates more coins than the market's ability to absorb these coins, the price per coin (whether denominated in bitcoins, dollars, pounds, yuan or another alt-coin) will naturally go down. This is not desirable for stakeholders and supporters of the coin.  While the continuous difficulty -djustment algorithms fix the problem of transactions not being processed expedintly, they bring an unwanted side effect: too many coins being generated.  
+ When a healthy blockchain generates more coins than the market's ability to absorb these coins, the price per coin will naturally go down (whether denominated in bitcoins, dollars, pounds, yuan or another alt-coin). This is not desirable for stakeholders and supporters of the coin.  While the continuous difficulty -djustment algorithms fix the problem of transactions not being processed expedintly, they bring an unwanted side effect: too many coins being generated.  
 
 ### 3) ≥ 51% Hashrate Attacks.
 * Excessive number of Orphaned Blocks.
