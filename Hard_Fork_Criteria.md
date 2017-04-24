@@ -12,8 +12,8 @@ Hashrate swings (which have been observed to go from a few MH/s to over 100 GH/s
  When a healthy blockchain generates more coins than the market's ability to absorb these coins, the price per coin (whether denominated in bitcoins, dollars, pounds, yuan or another alt-coin) will naturally go down. This is not desirable for stakeholders and supporters of the coin.  While the continuous difficulty -djustment algorithms fix the problem of transactions not being processed expedintly, they bring an unwanted side effect: too many coins being generated.  
 
 ### 3) ≥ 51% Hashrate Attacks.
-* Excessive number of Orphaned Blocks
-* Blockchain Anomalies
+* Excessive number of Orphaned Blocks.
+* Blockchain Anomalies.
 * Suspension of Withdrawals and Deposits on Cryptocurrency Exchanges.  
 
  Many longtime miners have abandoned mining Bitmark (BTM) because a some mining syndicate, commanding enough SCrypt hashpower, has been able to privately build on the Bitmark blockchain, and strategically and "selfishly" publish to the rest of the Bitmark network 'their' chain, which is neccesarily longer than any competing chain, only when it suits them, thus orphaning and wasting all the work of all the other other miners. This problem has to do with the 720 [block maturity](https://bitcoin.stackexchange.com/questions/23957/transaction-maturity-vs-block-maturity) requirement for generated coins to be used. Miners have to wait 720 blocks before they can spend the coins in a block they have mined. This 'selfish' syndicate is able to act this way because it must have an overwhelming computational advantage in SCrypt hash power. The kind of manipulation which the bitmark chain has experienced lately is in fact a type of 51% attack.  
