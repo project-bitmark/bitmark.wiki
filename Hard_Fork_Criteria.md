@@ -21,7 +21,7 @@ There have been reports on [BitcoinTalk.org](https://bitcointalk.org/index.php?t
 
 ### 4) Marking facilities.
 _Making Bitmark the premiere choice for marking applications._  
-It has often been asked what distinguishes Bitmark from other blockchain technologies, what advantage it has in regards to the many use cases of marking and related digital notarization applications.
+ It has often been asked what distinguishes Bitmark from other blockchain technologies, what advantage it has in regards to the many use cases of marking and related digital notarization applications.
 ---
 ## 2. The solution proposed should be documented
 
