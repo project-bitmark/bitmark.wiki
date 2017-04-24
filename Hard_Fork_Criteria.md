@@ -4,7 +4,7 @@ The bar for a hard fork in crypto currency is extremely high.  The reason being 
 
 
 ## 1. The problem(s) addressed should be documented   
-_This should be ideally understandable to a wide audience._
+_This should be ideally understandable to a wide audience._  
 The problems:  
 ### 1) Hashrate Swings.  
 Hashrate swing (which have been observed to go from a few MH/s to over 100 GH/s) result in a difficulty factor either much too high (which results in no blocks being found and thus no transactions processed, sometimes for as long as devera days !) or too low (blocks being found much too often, within seconds of each other).   This is the direct result of a difficulty adjustemnt algorithm which only takes action every 720 found blocks. This is much too unresponsive. Users of the coin have a reasonable exptectation that their transactions will be processed and validated quickly. The advertised inter-block time for bitmark is 2 minutes.  
