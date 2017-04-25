@@ -46,7 +46,7 @@ Code is working, testing, minor bug fixes
 
 Software ready to use
 
-### 23 April Final 17.04 Release
+### [23 April Final 17.04 Release](https://github.com/project-bitmark/bitmark/wiki/Bitmark-Release-17.04)
 
 Final release in cycle
 
