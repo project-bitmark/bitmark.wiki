@@ -2,7 +2,7 @@
 
 * [Goals](#goals-of-the-bitmark-project)
     1. [Relatively Stable](#relatively-stable)
-    2. [User Focused](#user-focussed)
+    2. [User Focused](#user-focused)
     3. [Maturing Innovations](#maturing-innovations)
 * [Block Chain Parameters](#block-chain-parameters)
     1. [Block Time: 120 Seconds (2 Minutes)](#block-time-120-seconds-2-minutes)
@@ -30,7 +30,7 @@ We aim to keep all aspects of Bitmark as stable as possible, whilst encouraging 
 * **Stable Growth**: 0 premine, 0 instamine, 0 IPO, 0 artificial inflation - Natural Growth and Adoption. This isn't about short term profit, any value given to the Bitmark will be a reflection of it's adoption and usefulness over time.
 * **Stable Development**: To provide long term active development [a donation based foundation fund](https://github.com/coinsolidation/bitmark/wiki/Development-Fund#block-reward-taxation) which aims to collect a total of 70,000 BTM (0.250% of the total bitmarks minted) has been created. This process is facilitated by the presence of [Investor Public Mining (IPM)](https://github.com/project-bitmark/bitmark/wiki/IPM-Pool)  (see: [Flow of Money](https://github.com/coinsolidation/bitmark/wiki/Currency#supply-and-distribution)).
 
-### User Focussed
+### User Focused
 * **Easing Adoption**: Adoption comes under the remit of the [Marking Initiative](https://github.com/project-bitmark/marking/wiki).
 * **Ease of Use**: Practical changes to user experience, added transactional information such as encrypted references and text, steps to aid and ease usage as we expect from online payment systems like paypal and skrill, combined with the traditional approach of banks. Additional enhancements to get practical data in and out of the coin interface, such as contact imports, and management features like subsidiary or joint accounts.
 * **No unnecessary bloat**: We do not aim to add feature after feature, rather to refine, consolidate, and simplify each area of existing functionality. New areas of functionality and UI will be built upon the API rather than baked in to the software, so that third parties can fork and adapt the code to provide their own alternatives.
@@ -40,7 +40,7 @@ We aim to keep all aspects of Bitmark as stable as possible, whilst encouraging 
 ### Maturing Innovations
 * **Refining**: Many alternative crypto currencies feature new innovations, whilst many are marketing hype or unneeded, some come from genuine user requirements. As solutions come to the fore they will either be refined and integrated in to the Bitmark project, or where multiple viable offerings exist the intersection will be well defined and then implemented.
 * **Maturing**: After features have matured in other alternative currencies, we will implement them in Bitmark, initially on the test network, then in a public beta, then in a new major release. We have no need to add things quickly, it's more important that they work as expected and are as refined as possible, with all justifications for adding having been qualified and agreed by the community of users.
-* **Innovating**: With the exception of our [usability focussed innovations around the API](http://bitmarknews.com/2014/08/25/bitmarks-future-the-power-of-the-api/), we do not aim to pointlessly innovate. Rather we aim to refine or standardize useful innovations and bring them to you from the alternative coin community as mature offerings.
+* **Innovating**: With the exception of our [usability focused innovations around the API](http://bitmarknews.com/2014/08/25/bitmarks-future-the-power-of-the-api/), we do not aim to pointlessly innovate. Rather we aim to refine or standardize useful innovations and bring them to you from the alternative coin community as mature offerings.
 
 ## Block Chain Parameters
 
