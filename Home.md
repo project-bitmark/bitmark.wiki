@@ -2,7 +2,7 @@
 
 * [Goals](#goals-of-the-bitmark-project)
     1. [Relatively Stable](#relatively-stable)
-    2. [User Focussed](#user-focussed)
+    2. [User Focused](#user-focussed)
     3. [Maturing Innovations](#maturing-innovations)
 * [Block Chain Parameters](#block-chain-parameters)
     1. [Block Time: 120 Seconds (2 Minutes)](#block-time-120-seconds-2-minutes)
