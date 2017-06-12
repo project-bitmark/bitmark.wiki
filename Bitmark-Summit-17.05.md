@@ -6,7 +6,7 @@ For anyone that would like to participate this week we will have our online deve
 - Collaboration
 - Ideas
 - Planning
-- Discussion (edited)
+- Discussion
 
 Everyone who wants to is welcome to particpate
 
