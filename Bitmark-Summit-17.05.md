@@ -56,6 +56,21 @@ http://explorer.bitmark.co/testnet/index.php
 
 (@etherdesign) has kindly offered to help with graphics and designs 
 
+(@beastr) was working on a case study of the poloniex troll box with a view to perhaps making a presentation to introduce it to new communities ... fortunately much of the polo troll box is still archived e.g.  web.archive.org/web/20170128230926/https://poloniex.com/markingLedger
+
+We would like to get all the explorers up to date and showing the correct coin amounts.  I think 2/3 were addessed during the summit, and we hope that we'll have all up to date this cycle.
+
+
+(@fdcanada) mining pool is a great idea. why not 2 ? for more decentralization I can work on that and if someone want to work with me it will be great. I offer the 2 server from Vultr with DDOS protection.
+
+## Ideas
+
+(@clint25) I will tell you the smartest move Bitmark could make right now. If the Bitmark community could actually create a host of chatrooms for each exchange, all those trollbox users would migrate over to those new communication channels. Marking could also be implemented right away or later. All those poor trollboxians looking for a way to hype/fud/etc. Opportunity knocks.
+
+I also think if it were popular soon, exchanges might add Bitmark merely to get a chat channel hosted by us.
+
+Maybe just concentrate on making one for Poloniex for now. I wouldn't make one on our website or anything, but something more like an app maybe? Perhaps something that could stay on top, or snap in/out. They might even be able to add the chat feed back into sites like Poloniex if the admin of Polo deemed it managed properly.
+
 ### Roadmap
 
 A roadmap will be produced with concrete deliverable as a result of this summit
