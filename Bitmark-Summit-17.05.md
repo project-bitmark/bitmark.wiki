@@ -22,7 +22,7 @@ By the end of the week we will hopefully have a plan of whats been released, wha
 
 The main topic this summit was around the poloniex deployment of marking.  Roughly 50,000 users are online at any one time on the poloniex trollbox.  However, a couple of issues have come up with this deployment.  
 
-Firstly for a few months, deposits and withdrawals have been suspended.  There is speculation as to the reason, but we have no concrete understanding of it currently.  Our aim is to engage and find out more, then work out next steps.  
+Firstly for a few months, deposits and withdrawals have been suspended.  There is speculation as to the reason, but we have no concrete understanding of it currently.  Our aim is to engage and find out more, then work out next steps.  At least four members of the community have taken the lead in raising tickets.
 
 Secondly, very recently the trollbox has been disabled.  This appears to be to free up support staff due to build up of issues else where.  We will have to monitor the progress on this.
 
@@ -43,6 +43,14 @@ There was also discussion about listing on other exchange such at bittrex as our
 There has been a fair bit of discussion of coin development and algo changes.  This is perhaps seen as a preemtive fix to perceived problems on poloniex and other issues such as orphaning of coins.  The bar remains high for any kind of fork, where developer / user / miner support needs to be established.  However some excellent progress in establishing already a testnet.
 
 http://explorer.bitmark.co/testnet/index.php
+
+### Development
+
+(@melvincarvalho) is interested in creating a desktop app for marking, and updating the passport and storage systems to the latest releases.  Also work on a brainwallet should be a relatively easy deliverable.
+
+(@leathan) is working on a mobile site, and also a trading bot.  Both are already starting to work, and look promising.
+
+(@etherdesign) has kindly offered to help with graphics and designs 
 
 ### Roadmap
 
