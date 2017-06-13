@@ -16,6 +16,18 @@ By the end of the week we will hopefully have a plan of whats been released, wha
 
 * https://github.com/project-bitmark/bitmark/wiki/White-Papers White Papers
 
+### Discussion
+
+#### Summary
+
+The main topic this summit was around the poloniex deployment of marking.  Roughly 50,000 users are online at any one time on the poloniex trollbox.  However, a couple of issues have come up with this deployment.  
+
+Firstly for a few months, deposits and withdrawals have been suspended.  There is speculation as to the reason, but we have no concrete understanding of it currently.  Our aim is to engage and find out more, then work out next steps.  
+
+Secondly, very recently the trollbox has been disabled.  This appears to be to free up support staff due to build up of issues else where.  We will have to monitor the progress on this.
+
+The next cycle will prioritize resolution of this issue, but other topics have been discussed.
+
 ### Planning
 
 General topics
