@@ -16,9 +16,9 @@ By the end of the week we will hopefully have a plan of whats been released, wha
 
 * https://github.com/project-bitmark/bitmark/wiki/White-Papers White Papers
 
-### Discussion
+## Discussion
 
-#### Summary
+### Summary
 
 The main topic this summit was around the poloniex deployment of marking.  Roughly 50,000 users are online at any one time on the poloniex trollbox.  However, a couple of issues have come up with this deployment.  
 
@@ -28,7 +28,7 @@ Secondly, very recently the trollbox has been disabled.  This appears to be to f
 
 The next cycle will prioritize resolution of this issue, but other topics have been discussed.
 
-## SUPERnet and Trading
+### SUPERnet and Trading
 
 The SUPERnet system is set to go live in the next month, and will offer decentralized trading for bitmark.  We look forward to trying this out.  Watch for updates here.
 
@@ -38,20 +38,12 @@ Additionally, @leathan will be working on a very interesting trading bot, with p
 
 There was also discussion about listing on other exchange such at bittrex as our trading volume has increased alot this cycle.
 
-### Planning
+### Coin development
 
-General topics
+There has been a fair bit of discussion of coin development and algo changes.  This is perhaps seen as a preemtive fix to perceived problems on poloniex and other issues such as orphaning of coins.  The bar remains high for any kind of fork, where developer / user / miner support needs to be established.  However some excellent progress in establishing already a testnet.
 
-* Partnerships (poloniex, superNET, klaranet) -- can we identify more | does someone want to work on this?
-* Poloniex issues, wallet temporarily disabled, trollbox temporarily down
-* Coin development (new algorithm)
-* Website (is there anything we would like to add)
-* Marking (APIs and apps)
-* Architecture and White Papers (In progress, see above)
-* Roadmap and release schedule (see above, need to curate feature lists)
+http://explorer.bitmark.co/testnet/index.php
 
-### Collaboration
+### Roadmap
 
-
-### Ideas
-
+A roadmap will be produced with concrete deliverable as a result of this summit
