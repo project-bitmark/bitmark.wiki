@@ -52,6 +52,8 @@ http://explorer.bitmark.co/testnet/index.php
 
 (@melvincarvalho) is interested in creating a desktop app for marking, and updating the passport and storage systems to the latest releases.  Also work on a brainwallet should be a relatively easy deliverable.
 
+(@akrmn) Hi all, I am working on the proposed hardfork. It includes 3 main features (dark gravity wave adjustment, coin emission modulation, and multi-algo POW). The github page is https://github.com/piratelinux/bitmark/tree/0.9.7 and currently testing and using the following block explorer to track the progress: http://explorer.bitmark.co/testnet/. I also want to add merge-mining and possibly a proof of stake voting mechanism. There are various ways for how to roll the hard fork out (set a fixed block number, use a voting activation mechanism,...) but for now I would like to test it some more (need to set up mining pools now) and see if there is interest. This should be able to stop the current selfish mining problem by making attacks more difficult with the multi algo approach 
+
 (@leathan) is working on a mobile site, and also a trading bot.  Both are already starting to work, and look promising.
 
 (@etherdesign) has kindly offered to help with graphics and designs 
