@@ -76,3 +76,7 @@ Maybe just concentrate on making one for Poloniex for now. I wouldn't make one o
 ### Roadmap
 
 A roadmap will be produced with concrete deliverable as a result of this summit
+
+Roadmap schedule will again be based on the Ubuntu timeline.  
+
+https://wiki.ubuntu.com/ArtfulAardvark/ReleaseSchedule
