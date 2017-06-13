@@ -28,6 +28,16 @@ Secondly, very recently the trollbox has been disabled.  This appears to be to f
 
 The next cycle will prioritize resolution of this issue, but other topics have been discussed.
 
+## SUPERnet and Trading
+
+The SUPERnet system is set to go live in the next month, and will offer decentralized trading for bitmark.  We look forward to trying this out.  Watch for updates here.
+
+https://supernet.org/en/resources/updates
+
+Additionally, @leathan will be working on a very interesting trading bot, with perhaps democratized voting for particular trades.  Work on this has already begun.
+
+There was also discussion about listing on other exchange such at bittrex as our trading volume has increased alot this cycle.
+
 ### Planning
 
 General topics
