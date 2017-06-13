@@ -26,6 +26,10 @@ Firstly for a few months, deposits and withdrawals have been suspended.  There i
 
 Secondly, very recently the trollbox has been disabled.  This appears to be to free up support staff due to build up of issues else where.  We will have to monitor the progress on this.
 
+There is also this interesting new trollbox 
+
+http://www.thetrollbox.net/home-preview.php?watcher=1
+
 The next cycle will prioritize resolution of this issue, but other topics have been discussed.
 
 ### SUPERnet and Trading
