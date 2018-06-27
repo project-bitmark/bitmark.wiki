@@ -1,5 +1,5 @@
 ## Calculating how many blocks you will mine
-Bitmark has been crafted to [distribute rewards fairly](https://github.com/project-bitmark/bitmark/wiki/Currency#supply-and-distribution) giving solo miners a chance at fairly mining their own blocks.
+Bitmark has been crafted to [distribute rewards fairly](https://github.com/project-bitmark/bitmark/wiki/Currency#supply-and-distribution) giving solo miners a chance at fairly mining their own blocks. This commitment has been renewed with the 8mPoW fork, democratizing mining.
 
 You can predict how often you will generate a block **on average** with the following calculation
 
