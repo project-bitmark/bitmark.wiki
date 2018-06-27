@@ -3,15 +3,17 @@ Bitmark has been crafted to [distribute rewards fairly](https://github.com/proje
 
 You can predict how often you will generate a block **on average** with the following calculation
 
-    (720/network-hashrate) * your-hashrate = number-of-blocks-per-day
+Each algo produces about 90 blocks per day, for a combined total of 720 blocks per day.
+
+    (90/network-hashrate) * your-hashrate = number-of-blocks-per-day
 
 As an example, if the `network-hashrate` is 1,270 MH/s, and `your-hashrate` is 6MH/s we can calculate
 
-    (720/1270) * 6 = 3.4 blocks per day (3 or 4 blocks)
+    (90/1270) * 6 = 0.4252 blocks per day (so one block every 2 or 3 days)
 
-Since you cannot mine a partial block, you should produce either 5 or 6 blocks per day, on average.
+Since you cannot mine a partial block, you should produce about 2 or 3 blocks per week, on average.
 
-Finding blocks is a random occurrence, if you mine for 7 days you should find the average blocks found per day is close to the average you have calculated, but since it is random you may mine 3 on one day, and 5 on another.
+Finding blocks is a random occurrence, if you mine for 7 days you should find the average blocks found per day is close to the average you have calculated, but since it is random you may mine 1 on one day, none another and 2 on another.
 
 Remember the network hashrate changes often, account for this in your estimations.
 
@@ -21,11 +23,25 @@ In order to solo mine you need to configure your Bitmark client to run as a serv
 ### Step 1: bitmark.conf
 Edit your bitmark.conf file to specify the following options
 
-    rpcuser=your_username
-    rpcpassword=a_very_long_password_here
+    rpcuser=<your_username>
+    rpcpassword=<a_very_long_and_secret_password_here>
     rpcallowip=192.168.1.*
     daemon=1
     server=1
+    miningalgo=<pow_algo_id>
+
+`Proof of	       Number		`
+  `Work		    <pow_algo_id>		`
+`Algorithm				`
+`————————————————————————————————————`
+`SCrypt 			 0`
+`SHA256d 		 1`
+`Yescrypt 		 2`
+`Argon2d 		 3`
+`X17 			 4`
+`Lyra2REv2 		 5`
+`EquiHash 		 6`
+`CryptoNight	         7`
 
 Then run bitmarkd or bitmark-qt.
 
