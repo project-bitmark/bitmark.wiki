@@ -1,4 +1,4 @@
-The standard way to imbed data into the blockchain is to use OP_RETURN `<some data>`. But if we want to be able to comment on existing data, or to comment on comments (creating a thread), we need some way to reference the txid and ouput number of the data or the comment. For this purpose, we propose adding an operator OP_COMMENT that takes 1 to 3 parameters.
+The standard way to imbed data into the blockchain is to create an output of the form OP_RETURN `<some data>`. But if we want to be able to comment on existing data, or to comment on comments (creating a thread), we need some way to reference the txid and ouput number of the data or the comment. For this purpose, we propose adding an operator OP_COMMENT that takes 1 to 3 parameters.
 
 If there is only one parameter, this parameter is the comment (max 255 characters), and the txid is assumed to be the txid containing the comment, and no particular output is being commented on in this case (just the transaction as a whole).
 
