@@ -25,6 +25,16 @@ a  futuristic  Internet  that  may  be  composed  and  powered  by Blockchains  
 
 https://semanticblocks.files.wordpress.com/2017/03/linked_blockchain_paper.pdf
 
+## Chainpoint
+
+A scalable protocol for anchoring data in the blockchain and generating blockchain receipts
+
+### Abstract
+
+A standard for maximizing the scalability of anchoring data in the blockchain and generating blockchain receipts. Each receipt contains the information needed to verify the data without relying on a trusted third party. The original Chainpoint 1.0 specification has been updated based on a year of learning.
+
+https://github.com/chainpoint/whitepaper/blob/master/chainpoint_white_paper.pdf
+
 ## Webscale, Fit for Purpose Blockchains
 
 ### Abstract
