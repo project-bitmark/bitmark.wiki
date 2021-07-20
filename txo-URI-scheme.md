@@ -48,10 +48,12 @@ The chain is not currently specified, but is likely to be assumed from the conte
 ### Examples
 
 Just the tx:
- txo:86d7106f3a3de59ce8e4d6bcee112ebed0f78ff5318b56bd8123fe6cc4612fbe
+
+``` txo:86d7106f3a3de59ce8e4d6bcee112ebed0f78ff5318b56bd8123fe6cc4612fbe```
 
 Tx with output 0:
- txo:86d7106f3a3de59ce8e4d6bcee112ebed0f78ff5318b56bd8123fe6cc4612fbe:0
+
+``` txo:86d7106f3a3de59ce8e4d6bcee112ebed0f78ff5318b56bd8123fe6cc4612fbe:0```
 
 Characters must be URI encoded properly.
 
