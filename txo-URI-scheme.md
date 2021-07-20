@@ -1,5 +1,5 @@
 <pre>
-  BIP: 21
+  BIP: 100021
   Layer: Applications
   Title: URI Scheme
   Author: Melvin Carvalho <melvincarvalho@gmail.com>
@@ -38,8 +38,6 @@ Elements of the query component may contain characters outside the valid range. 
 The scheme component ("txo:") is case-insensitive, and implementations must accept any combination of uppercase and lowercase letters. The rest of the URI is case-sensitive, including the query parameter keys.
 
 The chain is not currently specified, but is likely to be assumed from the context.  At some point in future the chain may be specified.  Supported chains are fair coins and derivatives e.g. bitcoin, litecoin, bitmark, liquid plus testnets
-
-### Query Keys 
 
 ## Forward compatibility
 
