@@ -23,18 +23,18 @@ We track a trailing 1 year time frame, and the highest hash rate peak in that 1-
 
 3) The interval for calculating the historical peak hash rate (1 year = 32,850 blocks = 90 blocks / day X 365 days )
 
-Definitions
+## Definitions
 
-Block Reward - The number of new coins emitted or issued in a block
+### Block Reward - The number of new coins emitted or issued in a block
 
-Nominal Block Reward -
+### Nominal Block Reward -
 
-Peak Hashrate - Highest hash rate observed during a period of time. We choose the average of one day ( 720 block for Bitmark make one day, and since there are 8 PoW algorithms working in parallel, each PoW algo contributes 90 blocks to these 720 daily blocks) as the curernt_hashrate data point,  with the peak hash rate selected from  period of 1 year ( 262,800 blocks )
+### Peak Hashrate - Highest hash rate observed during a period of time. We choose the average of one day ( 720 block for Bitmark make one day, and since there are 8 PoW algorithms working in parallel, each PoW algo contributes 90 blocks to these 720 daily blocks) as the curernt_hashrate data point,  with the peak hash rate selected from  period of 1 year ( 262,800 blocks )
 Current Hashrate - The average hash rate of the just-completed 90 block long day (per algo).
 
-ESF - Emission Scaling Factor (ESF), formerly referred to as Subsidy Scaling Factor (SSF) (Perhaps we should use ERF or Emission Reduction Factor, to emphasize that we never have increased emission above original limits ?) 
+### ESF - Emission Scaling Factor (**ESF**), formerly referred to as Subsidy Scaling Factor (**SSF**) (Perhaps we should use **ERF **or Emission Reduction Factor, to emphasize that we never have increased emission above original limits ?) 
 
-Epoch or Era - both terms refer to the number of blocks , which constitute a definite period of time, during the which a nominal block reward is in effect. Each era_s nominal block reward is defined by the original Bitmark block reward halving and quartering scheme.   In bitcoin, as in the original Bitmark scheme, an each era always has the same number of blocks, since the block reward never varies during the era.   Under governance by CEM, however, and era may be lengthened by many blocks, because CEM may reduce the reward coins emitted in a day_s blocks, thus delaying the completion of the emission corresponding to that era.
+### Epoch or ### Era - both terms refer to the number of blocks , which constitute a definite period of time, during the which a nominal block reward is in effect. Each era_s nominal block reward is defined by the original Bitmark block reward halving and quartering scheme.   In bitcoin, as in the original Bitmark scheme, an each era always has the same number of blocks, since the block reward never varies during the era.   Under governance by CEM, however, and era may be lengthened by many blocks, because CEM may reduce the reward coins emitted in a day_s blocks, thus delaying the completion of the emission corresponding to that era.
 
-Historical Notes
+## Historical Notes
 BitMark v0.9.6 was never released
