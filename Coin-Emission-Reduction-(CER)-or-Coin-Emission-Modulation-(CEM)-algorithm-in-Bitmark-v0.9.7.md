@@ -37,7 +37,7 @@ Current Hashrate - The average hash rate of the just-completed 90 block long day
 ### ESF
 Emission Scaling Factor (**ESF**), formerly referred to as Subsidy Scaling Factor (**SSF**) (Perhaps we should use **ERF **or Emission Reduction Factor, to emphasize that we never have increased emission above original limits ?) 
 
-### Epoch or ### Er
+### Epoch or Era
 both terms refer to the number of blocks , which constitute a definite period of time, during the which a nominal block reward is in effect. Each era_s nominal block reward is defined by the original Bitmark block reward halving and quartering scheme.   In bitcoin, as in the original Bitmark scheme, an each era always has the same number of blocks, since the block reward never varies during the era.   Under governance by CEM, however, and era may be lengthened by many blocks, because CEM may reduce the reward coins emitted in a day_s blocks, thus delaying the completion of the emission corresponding to that era.
 
 ## Historical Notes
