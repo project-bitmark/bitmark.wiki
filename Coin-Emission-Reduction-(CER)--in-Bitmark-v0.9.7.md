@@ -1,4 +1,4 @@
-# Coin Emission Modulation - (CEM v0.1 in Bitmark v0.9.7)
+# Coin Emission Reduction / Modulation - (CEM v0.1 in Bitmark v0.9.7)
 
 ## Modulation
 
