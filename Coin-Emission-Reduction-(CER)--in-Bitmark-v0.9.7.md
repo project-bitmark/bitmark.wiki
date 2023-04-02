@@ -30,7 +30,8 @@ In the original Bitmark mining system, epoch rollovers, defined as the change in
 
 ## Coin Emission Modulation
 
-The Bitmark Coin Emission Modulation algorithm, version 1.0, or CEM v1, affects the block reward by multiplying one half of the entire reward by the ratio of the current hash rate over the peak hash rate. The peak hash rate is the maximum of the daily hash rates observed over the past 365 days. This ratio (current / peak hash rate) is defined as the emission scaling factor, or ESF and it determines whether the block reward is reduced proportionately or given in full.   If the current hash rate is at or above the peak hash rate, then the ESF is 1 and the epoch's full block reward is given. If the current hash rate is below the peak hash rate, then the block reward gets reduced proportionately until a minimum, which is 1/2 of the whole block reward for the epoch, which is always is awarded in all mined blocks.
+The Bitmark Coin Emission Modulation algorithm, version 1.0, or CEM v1, affects the block reward by multiplying one half of the entire reward by the ratio of the current hash rate over the peak hash rate. 
+The peak hash rate is the maximum of the daily hash rates observed over the past 365 days. This ratio (current / peak hash rate) is defined as the emission scaling factor, or ESF and it determines whether the block reward is reduced proportionately or given in full.   If the current hash rate is at or above the peak hash rate, then the ESF is 1 and the epoch's full block reward is given. If the current hash rate is below the peak hash rate, then the block reward gets reduced proportionately until a minimum, which is 1/2 of the whole block reward for the epoch, which is always is awarded in all mined blocks.
 
 ESF = current_hash_rate / peak_hash_rate.
 
