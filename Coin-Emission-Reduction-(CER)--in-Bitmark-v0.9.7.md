@@ -11,15 +11,15 @@ Bitmark is a decentralized blockchain platform that uses 8 proof-of-work (PoW) c
 
 The Bitmark block reward epochs are the intervals at which the block reward for mining new blocks changes. Bitmark initially modeled it’s block reward and epoch system after Bitcoin and Litecoin, but with an additional quartering of the reward between the traditional halvings. Bitmark’s genesis block carried the initial reward of 20 Bitmarks. The first few block reward epochs and their rollover events are: 
 
-1st epoch, Initial block reward: 20 BITMARK tokens per block
-2nd epoch, First quartering: 15 BITMARK tokens per block
-3rd epoch, First halving: 10 BITMARK tokens per block
-4th epoch, Second quartering: 7.5 BITMARK tokens per block
-5th epoch, Second halving: 5 BITMARK tokens per block
-6th epoch, Third quartering: 3.75 BITMARK tokens per block
-7th epoch, Third halving: 2.5 BITMARK tokens per block
-8th epoch, Fourth quartering: 1.875 BITMARK tokens per block
-9th epoch, Fourth halving: 1.25 BITMARK tokens per block
+* 1st epoch, Initial block reward: 20 BITMARK tokens per block
+* 2nd epoch, First quartering: 15 BITMARK tokens per block
+* 3rd epoch, First halving: 10 BITMARK tokens per block
+* 4th epoch, Second quartering: 7.5 BITMARK tokens per block
+* 5th epoch, Second halving: 5 BITMARK tokens per block
+* 6th epoch, Third quartering: 3.75 BITMARK tokens per block
+* 7th epoch, Third halving: 2.5 BITMARK tokens per block
+* 8th epoch, Fourth quartering: 1.875 BITMARK tokens per block
+* 9th epoch, Fourth halving: 1.25 BITMARK tokens per block
 
 In the original Bitmark mining system, epoch rollovers, defined as the change into the next block reward epoch, occurred after a specific number of blocks were added to the blockchain. However, the community adopted a fork on June 6th, 2018, which introduced three major changes to Bitmark:
 
