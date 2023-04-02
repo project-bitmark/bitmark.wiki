@@ -9,6 +9,7 @@
 
 Bitmark is a decentralized blockchain platform that uses 8 proof-of-work (PoW) consensus algorithms to secure its network and validate transactions. In the Bitmark network, block rewards are given to miners who contribute computing power to validate transactions and add new blocks to the blockchain.
 
+## Block Reward Epochs
 The Bitmark block reward epochs are the intervals at which the block reward for mining new blocks changes. Bitmark initially modeled it’s block reward and epoch system after Bitcoin and Litecoin, but with an additional quartering of the reward between the traditional halvings. Bitmark’s genesis block carried the initial reward of 20 Bitmarks. The first few block reward epochs and their rollover events are: 
 
 * 1st epoch, Initial block reward: 20 BITMARK tokens per block
@@ -26,6 +27,8 @@ In the original Bitmark mining system, epoch rollovers, defined as the change in
 1.	The addition of 7 more proof-of-work (PoW) algorithms to complement the original Scrypt algorithm and the enabling of merge-mining on all algorithms.
 2.	The adoption of the Dark Gravity Wave mining difficulty regulating function.
 3.	The implementation of the Coin Emission Modulation (CEM) algorithm to reduce block rewards, on a per PoW algorithm basis, by comparing the current hash rate of the algorithm to recent hash rate peaks.
+
+## Coin Emission Modulation
 
 The Bitmark Coin Emission Modulation algorithm, version 1.0, or CEM v1, affects the block reward by multiplying one half of the entire reward by the ratio of the current hash rate over the peak hash rate. The peak hash rate is the maximum of the daily hash rates observed over the past 365 days. This ratio (current / peak hash rate) is defined as the emission scaling factor, or ESF and it determines whether the block reward is reduced proportionately or given in full.   If the current hash rate is at or above the peak hash rate, then the ESF is 1 and the epoch's full block reward is given. If the current hash rate is below the peak hash rate, then the block reward gets reduced proportionately until a minimum, which is 1/2 of the whole block reward for the epoch, which is always is awarded in all mined blocks.
 
