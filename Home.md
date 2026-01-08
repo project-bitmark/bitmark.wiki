@@ -4,6 +4,7 @@
     1. [Relatively Stable](#relatively-stable)
     2. [User Focused](#user-focused)
     3. [Maturing Innovations](#maturing-innovations)
+* [Technical Differences from Bitcoin](Technical-Differences-from-Bitcoin) - Comprehensive technical reference
 * [Block Chain Parameters](#block-chain-parameters)
     1. [Block Time: 120 Seconds (2 Minutes)](#block-time-120-seconds-2-minutes)
     2. [Block Maturity & Difficulty Re-target: 720 Blocks (1 Day)](#block-maturity--difficulty-re-target-720-blocks-1-day)
